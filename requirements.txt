@@ -1,0 +1,4 @@
+onnxruntime>=1.20
+Pillow>=10
+numpy>=1.26
+c2pa-python>=0.39

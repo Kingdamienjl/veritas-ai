@@ -1,0 +1,5 @@
+.venv/
+models/*.onnx
+data/*.db
+data/audio_fixtures/
+__pycache__/

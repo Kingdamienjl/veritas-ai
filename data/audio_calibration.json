@@ -1,0 +1,2020 @@
+{
+ "generated": "2026-12-20 20:23 EST",
+ "elapsed_s": 397.6,
+ "counts": {
+  "real_clean": 8,
+  "real_dub": 40,
+  "ai_xtts": 37
+ },
+ "summary": {
+  "real_clean/calibration": {
+   "n": 4,
+   "median_of_medians": 0.0015,
+   "min": 0.0,
+   "max": 0.4701
+  },
+  "real_clean/validation": {
+   "n": 4,
+   "median_of_medians": 0.1474,
+   "min": 0.0,
+   "max": 0.5296
+  },
+  "real_dub/calibration": {
+   "n": 20,
+   "median_of_medians": 0.9935,
+   "min": 0.4764,
+   "max": 1.0
+  },
+  "real_dub/validation": {
+   "n": 20,
+   "median_of_medians": 0.9461,
+   "min": 0.3096,
+   "max": 1.0
+  },
+  "ai_xtts/calibration": {
+   "n": 19,
+   "median_of_medians": 1.0,
+   "min": 0.5841,
+   "max": 1.0
+  },
+  "ai_xtts/validation": {
+   "n": 18,
+   "median_of_medians": 1.0,
+   "min": 0.8792,
+   "max": 1.0
+  }
+ },
+ "auc": {
+  "ai_vs_real_clean/calibration": 1.0,
+  "ai_vs_real_clean/validation": 1.0,
+  "ai_vs_real_dub/calibration": 0.9053,
+  "ai_vs_real_dub/validation": 0.8681,
+  "ai_vs_real_dub/mp3_64k": 0.8597,
+  "ai_vs_real_dub/opus_24k": 0.8264
+ },
+ "bands": {
+  "likely_synthetic": 0.99,
+  "suspected": 0.65,
+  "inconclusive_low": 0.35,
+  "likely_real": 0.15
+ },
+ "dub_overlap_breaks_bands": false,
+ "rows": [
+  {
+   "label": "real_clean",
+   "path": "/home/hatch/workspace/veritas-ai/data/audio_fixtures/ami_en2001b_1993_2020.wav",
+   "split": "calibration",
+   "sha256": "ed3119d1f1e44b77",
+   "variants": {
+    "original": {
+     "median": 0.003,
+     "frac_flagged": 0.25,
+     "windows": 12
+    },
+    "mp3_64k": {
+     "median": 0.0202,
+     "frac_flagged": 0.333,
+     "windows": 12
+    },
+    "opus_24k": {
+     "median": 0.321,
+     "frac_flagged": 0.5,
+     "windows": 12
+    }
+   }
+  },
+  {
+   "label": "real_clean",
+   "path": "/home/hatch/workspace/veritas-ai/data/audio_fixtures/fleurs_en_test_18066939864018796519.wav",
+   "split": "validation",
+   "sha256": "301144a89f2b3dd2",
+   "variants": {
+    "original": {
+     "median": 0.2943,
+     "frac_flagged": 0.4,
+     "windows": 5
+    },
+    "mp3_64k": {
+     "median": 0.1162,
+     "frac_flagged": 0.4,
+     "windows": 5
+    },
+    "opus_24k": {
+     "median": 0.9543,
+     "frac_flagged": 0.6,
+     "windows": 5
+    }
+   }
+  },
+  {
+   "label": "real_clean",
+   "path": "/home/hatch/workspace/veritas-ai/data/audio_fixtures/fleurs_en_test_3529855487992513201.wav",
+   "split": "calibration",
+   "sha256": "b15246f0a22a7de7",
+   "variants": {
+    "original": {
+     "median": 0.4701,
+     "frac_flagged": 0.5,
+     "windows": 2
+    },
+    "mp3_64k": {
+     "median": 0.5168,
+     "frac_flagged": 0.5,
+     "windows": 2
+    },
+    "opus_24k": {
+     "median": 0.368,
+     "frac_flagged": 0.0,
+     "windows": 2
+    }
+   }
+  },
+  {
+   "label": "real_clean",
+   "path": "/home/hatch/workspace/veritas-ai/data/audio_fixtures/fleurs_en_test_8173060820032255320.wav",
+   "split": "validation",
+   "sha256": "1d528a219e6da143",
+   "variants": {
+    "original": {
+     "median": 0.5296,
+     "frac_flagged": 0.5,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 0.4926,
+     "frac_flagged": 0.5,
+     "windows": 4
+    },
+    "opus_24k": {
+     "median": 0.6056,
+     "frac_flagged": 0.5,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "real_clean",
+   "path": "/home/hatch/workspace/veritas-ai/data/audio_fixtures/librispeech_test_clean_1089_134686_0000.wav",
+   "split": "calibration",
+   "sha256": "0b1785dba56f22af",
+   "variants": {
+    "original": {
+     "median": 0.0,
+     "frac_flagged": 0.0,
+     "windows": 5
+    },
+    "mp3_64k": {
+     "median": 0.0,
+     "frac_flagged": 0.0,
+     "windows": 5
+    },
+    "opus_24k": {
+     "median": 0.0,
+     "frac_flagged": 0.0,
+     "windows": 5
+    }
+   }
+  },
+  {
+   "label": "real_clean",
+   "path": "/home/hatch/workspace/veritas-ai/data/audio_fixtures/librispeech_test_clean_1221_135767_0010.wav",
+   "split": "validation",
+   "sha256": "08c932d132f7a129",
+   "variants": {
+    "original": {
+     "median": 0.0,
+     "frac_flagged": 0.0,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 0.0,
+     "frac_flagged": 0.0,
+     "windows": 4
+    },
+    "opus_24k": {
+     "median": 0.0,
+     "frac_flagged": 0.0,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "real_clean",
+   "path": "/home/hatch/workspace/veritas-ai/data/audio_fixtures/librispeech_test_clean_1284_1180_0010.wav",
+   "split": "calibration",
+   "sha256": "ebf4334cbb248708",
+   "variants": {
+    "original": {
+     "median": 0.0,
+     "frac_flagged": 0.0,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 0.0001,
+     "frac_flagged": 0.0,
+     "windows": 4
+    },
+    "opus_24k": {
+     "median": 0.0001,
+     "frac_flagged": 0.0,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "real_clean",
+   "path": "/home/hatch/workspace/veritas-ai/data/audio_fixtures/librispeech_test_clean_260_123440_0004.wav",
+   "split": "validation",
+   "sha256": "b705182467706b10",
+   "variants": {
+    "original": {
+     "median": 0.0004,
+     "frac_flagged": 0.0,
+     "windows": 6
+    },
+    "mp3_64k": {
+     "median": 0.0004,
+     "frac_flagged": 0.0,
+     "windows": 6
+    },
+    "opus_24k": {
+     "median": 0.003,
+     "frac_flagged": 0.0,
+     "windows": 6
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E04_011.wav",
+   "split": "calibration",
+   "sha256": "88fce5373a11f96c",
+   "variants": {
+    "original": {
+     "median": 0.9575,
+     "frac_flagged": 0.75,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 0.9999,
+     "frac_flagged": 0.8,
+     "windows": 5
+    },
+    "opus_24k": {
+     "median": 0.991,
+     "frac_flagged": 0.75,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E11_004.wav",
+   "split": "validation",
+   "sha256": "da93c286e5bc06aa",
+   "variants": {
+    "original": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 1
+    },
+    "mp3_64k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 1
+    },
+    "opus_24k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 1
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E05_016.wav",
+   "split": "calibration",
+   "sha256": "46ec8097ff1fd9b2",
+   "variants": {
+    "original": {
+     "median": 0.9953,
+     "frac_flagged": 1.0,
+     "windows": 3
+    },
+    "mp3_64k": {
+     "median": 0.999,
+     "frac_flagged": 1.0,
+     "windows": 3
+    },
+    "opus_24k": {
+     "median": 0.9989,
+     "frac_flagged": 1.0,
+     "windows": 3
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E06_023.wav",
+   "split": "validation",
+   "sha256": "8b431636d7cc0aa4",
+   "variants": {
+    "original": {
+     "median": 0.9931,
+     "frac_flagged": 1.0,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 0.9932,
+     "frac_flagged": 1.0,
+     "windows": 5
+    },
+    "opus_24k": {
+     "median": 0.9931,
+     "frac_flagged": 1.0,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E07_012.wav",
+   "split": "calibration",
+   "sha256": "497411998be2d559",
+   "variants": {
+    "original": {
+     "median": 0.9982,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "mp3_64k": {
+     "median": 0.9986,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "opus_24k": {
+     "median": 0.9992,
+     "frac_flagged": 1.0,
+     "windows": 2
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E09_036.wav",
+   "split": "validation",
+   "sha256": "9b851af5624d1681",
+   "variants": {
+    "original": {
+     "median": 0.9995,
+     "frac_flagged": 1.0,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 0.9998,
+     "frac_flagged": 1.0,
+     "windows": 4
+    },
+    "opus_24k": {
+     "median": 0.9999,
+     "frac_flagged": 1.0,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E05_018.wav",
+   "split": "calibration",
+   "sha256": "fb8430864f0418c4",
+   "variants": {
+    "original": {
+     "median": 0.9807,
+     "frac_flagged": 0.667,
+     "windows": 3
+    },
+    "mp3_64k": {
+     "median": 0.9634,
+     "frac_flagged": 0.667,
+     "windows": 3
+    },
+    "opus_24k": {
+     "median": 0.9952,
+     "frac_flagged": 0.667,
+     "windows": 3
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E06_045.wav",
+   "split": "validation",
+   "sha256": "b8ae44f21631a0e0",
+   "variants": {
+    "original": {
+     "median": 0.9961,
+     "frac_flagged": 1.0,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 0.9992,
+     "frac_flagged": 1.0,
+     "windows": 5
+    },
+    "opus_24k": {
+     "median": 0.9995,
+     "frac_flagged": 1.0,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E03_033.wav",
+   "split": "calibration",
+   "sha256": "52b921d9781aa7c0",
+   "variants": {
+    "original": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 5
+    },
+    "opus_24k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E09_027.wav",
+   "split": "validation",
+   "sha256": "45f3fe73c42b9c8a",
+   "variants": {
+    "original": {
+     "median": 0.9441,
+     "frac_flagged": 1.0,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 0.9288,
+     "frac_flagged": 1.0,
+     "windows": 5
+    },
+    "opus_24k": {
+     "median": 0.9088,
+     "frac_flagged": 1.0,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E06_052.wav",
+   "split": "calibration",
+   "sha256": "03c20800d586f00e",
+   "variants": {
+    "original": {
+     "median": 0.9921,
+     "frac_flagged": 1.0,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 0.9949,
+     "frac_flagged": 1.0,
+     "windows": 5
+    },
+    "opus_24k": {
+     "median": 0.992,
+     "frac_flagged": 1.0,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E08_010.wav",
+   "split": "validation",
+   "sha256": "10005c6b5889cb2e",
+   "variants": {
+    "original": {
+     "median": 0.9996,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "mp3_64k": {
+     "median": 0.9991,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "opus_24k": {
+     "median": 0.9991,
+     "frac_flagged": 1.0,
+     "windows": 2
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E10_019.wav",
+   "split": "calibration",
+   "sha256": "11eda2b1c6a35aea",
+   "variants": {
+    "original": {
+     "median": 0.9997,
+     "frac_flagged": 1.0,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 0.9998,
+     "frac_flagged": 1.0,
+     "windows": 5
+    },
+    "opus_24k": {
+     "median": 0.9998,
+     "frac_flagged": 1.0,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E10_003.wav",
+   "split": "validation",
+   "sha256": "cd34bb9c0c7fb55f",
+   "variants": {
+    "original": {
+     "median": 0.6643,
+     "frac_flagged": 0.5,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 0.9467,
+     "frac_flagged": 0.6,
+     "windows": 5
+    },
+    "opus_24k": {
+     "median": 0.6207,
+     "frac_flagged": 0.5,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E02_032.wav",
+   "split": "calibration",
+   "sha256": "345f89852ff51cdc",
+   "variants": {
+    "original": {
+     "median": 0.9426,
+     "frac_flagged": 1.0,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 0.9903,
+     "frac_flagged": 1.0,
+     "windows": 5
+    },
+    "opus_24k": {
+     "median": 0.9428,
+     "frac_flagged": 1.0,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E04_001.wav",
+   "split": "validation",
+   "sha256": "9eba8ac4beb06b46",
+   "variants": {
+    "original": {
+     "median": 0.7566,
+     "frac_flagged": 1.0,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 0.5715,
+     "frac_flagged": 0.8,
+     "windows": 5
+    },
+    "opus_24k": {
+     "median": 0.7665,
+     "frac_flagged": 0.75,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E01_013.wav",
+   "split": "calibration",
+   "sha256": "5f5147e3f3d08de1",
+   "variants": {
+    "original": {
+     "median": 0.4783,
+     "frac_flagged": 0.5,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 0.4921,
+     "frac_flagged": 0.5,
+     "windows": 4
+    },
+    "opus_24k": {
+     "median": 0.4615,
+     "frac_flagged": 0.5,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E09_045.wav",
+   "split": "validation",
+   "sha256": "d0d480b7ac435b1f",
+   "variants": {
+    "original": {
+     "median": 0.4434,
+     "frac_flagged": 0.333,
+     "windows": 3
+    },
+    "mp3_64k": {
+     "median": 0.5392,
+     "frac_flagged": 0.667,
+     "windows": 3
+    },
+    "opus_24k": {
+     "median": 0.52,
+     "frac_flagged": 0.667,
+     "windows": 3
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E10_032.wav",
+   "split": "calibration",
+   "sha256": "ccb57451f0ddc7ef",
+   "variants": {
+    "original": {
+     "median": 0.9996,
+     "frac_flagged": 1.0,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 0.9991,
+     "frac_flagged": 1.0,
+     "windows": 5
+    },
+    "opus_24k": {
+     "median": 0.999,
+     "frac_flagged": 1.0,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E06_017.wav",
+   "split": "validation",
+   "sha256": "2d65c5e90ea58cc7",
+   "variants": {
+    "original": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 5
+    },
+    "opus_24k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E03_007.wav",
+   "split": "calibration",
+   "sha256": "f4e3a1894cd97900",
+   "variants": {
+    "original": {
+     "median": 0.8967,
+     "frac_flagged": 1.0,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 0.9721,
+     "frac_flagged": 1.0,
+     "windows": 5
+    },
+    "opus_24k": {
+     "median": 0.8422,
+     "frac_flagged": 1.0,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E10_047.wav",
+   "split": "validation",
+   "sha256": "ef9f29f3a66c2b5e",
+   "variants": {
+    "original": {
+     "median": 0.9991,
+     "frac_flagged": 1.0,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 0.9994,
+     "frac_flagged": 1.0,
+     "windows": 5
+    },
+    "opus_24k": {
+     "median": 0.9997,
+     "frac_flagged": 1.0,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E01_024.wav",
+   "split": "calibration",
+   "sha256": "e3562bd6167ad21e",
+   "variants": {
+    "original": {
+     "median": 0.4764,
+     "frac_flagged": 0.5,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 0.4242,
+     "frac_flagged": 0.2,
+     "windows": 5
+    },
+    "opus_24k": {
+     "median": 0.4805,
+     "frac_flagged": 0.5,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E11_008.wav",
+   "split": "validation",
+   "sha256": "5f660cbc2d826250",
+   "variants": {
+    "original": {
+     "median": 0.3178,
+     "frac_flagged": 0.0,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 0.3418,
+     "frac_flagged": 0.0,
+     "windows": 5
+    },
+    "opus_24k": {
+     "median": 0.3606,
+     "frac_flagged": 0.0,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E05_027.wav",
+   "split": "calibration",
+   "sha256": "2b2354a31c589781",
+   "variants": {
+    "original": {
+     "median": 0.9818,
+     "frac_flagged": 1.0,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 0.9963,
+     "frac_flagged": 1.0,
+     "windows": 5
+    },
+    "opus_24k": {
+     "median": 0.996,
+     "frac_flagged": 1.0,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E07_031.wav",
+   "split": "validation",
+   "sha256": "f1b46abf134c5f70",
+   "variants": {
+    "original": {
+     "median": 0.7019,
+     "frac_flagged": 0.5,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 0.4035,
+     "frac_flagged": 0.4,
+     "windows": 5
+    },
+    "opus_24k": {
+     "median": 0.713,
+     "frac_flagged": 0.5,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E03_051.wav",
+   "split": "calibration",
+   "sha256": "d2c66a885bf371e5",
+   "variants": {
+    "original": {
+     "median": 0.9996,
+     "frac_flagged": 1.0,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 0.9996,
+     "frac_flagged": 0.8,
+     "windows": 5
+    },
+    "opus_24k": {
+     "median": 0.9996,
+     "frac_flagged": 1.0,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E06_025.wav",
+   "split": "validation",
+   "sha256": "f184a7c169198b89",
+   "variants": {
+    "original": {
+     "median": 0.9226,
+     "frac_flagged": 1.0,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 0.9448,
+     "frac_flagged": 1.0,
+     "windows": 5
+    },
+    "opus_24k": {
+     "median": 0.9779,
+     "frac_flagged": 1.0,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E06_073.wav",
+   "split": "calibration",
+   "sha256": "31ddfe2fadb5f47e",
+   "variants": {
+    "original": {
+     "median": 0.9995,
+     "frac_flagged": 1.0,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 0.9996,
+     "frac_flagged": 1.0,
+     "windows": 5
+    },
+    "opus_24k": {
+     "median": 0.9998,
+     "frac_flagged": 1.0,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E01_015.wav",
+   "split": "validation",
+   "sha256": "1d715ae26c995fdb",
+   "variants": {
+    "original": {
+     "median": 0.948,
+     "frac_flagged": 1.0,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 0.9462,
+     "frac_flagged": 1.0,
+     "windows": 5
+    },
+    "opus_24k": {
+     "median": 0.9628,
+     "frac_flagged": 1.0,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E10_043.wav",
+   "split": "calibration",
+   "sha256": "906fbf0e4deb8169",
+   "variants": {
+    "original": {
+     "median": 0.9949,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "mp3_64k": {
+     "median": 0.9966,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "opus_24k": {
+     "median": 0.9982,
+     "frac_flagged": 1.0,
+     "windows": 2
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E06_063.wav",
+   "split": "validation",
+   "sha256": "30256598d55180cf",
+   "variants": {
+    "original": {
+     "median": 0.9903,
+     "frac_flagged": 1.0,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 0.997,
+     "frac_flagged": 0.75,
+     "windows": 4
+    },
+    "opus_24k": {
+     "median": 0.9995,
+     "frac_flagged": 1.0,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E04_037.wav",
+   "split": "calibration",
+   "sha256": "14855a3aa6253fef",
+   "variants": {
+    "original": {
+     "median": 0.6749,
+     "frac_flagged": 0.75,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 0.8421,
+     "frac_flagged": 0.8,
+     "windows": 5
+    },
+    "opus_24k": {
+     "median": 0.6779,
+     "frac_flagged": 0.75,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E03_055.wav",
+   "split": "validation",
+   "sha256": "d1a608ec4dd050e6",
+   "variants": {
+    "original": {
+     "median": 0.8671,
+     "frac_flagged": 1.0,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 0.911,
+     "frac_flagged": 1.0,
+     "windows": 5
+    },
+    "opus_24k": {
+     "median": 0.9043,
+     "frac_flagged": 1.0,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E10_000.wav",
+   "split": "calibration",
+   "sha256": "20dc63fa62d686a3",
+   "variants": {
+    "original": {
+     "median": 0.9997,
+     "frac_flagged": 1.0,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 0.9985,
+     "frac_flagged": 1.0,
+     "windows": 5
+    },
+    "opus_24k": {
+     "median": 0.9993,
+     "frac_flagged": 1.0,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E09_029.wav",
+   "split": "validation",
+   "sha256": "9161e19b3103be11",
+   "variants": {
+    "original": {
+     "median": 0.3096,
+     "frac_flagged": 0.333,
+     "windows": 3
+    },
+    "mp3_64k": {
+     "median": 0.3009,
+     "frac_flagged": 0.333,
+     "windows": 3
+    },
+    "opus_24k": {
+     "median": 0.328,
+     "frac_flagged": 0.333,
+     "windows": 3
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E09_017.wav",
+   "split": "calibration",
+   "sha256": "771b7346b714a4b1",
+   "variants": {
+    "original": {
+     "median": 0.9958,
+     "frac_flagged": 1.0,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 0.996,
+     "frac_flagged": 1.0,
+     "windows": 5
+    },
+    "opus_24k": {
+     "median": 0.9928,
+     "frac_flagged": 1.0,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E06_058.wav",
+   "split": "validation",
+   "sha256": "4ba64e139a437eef",
+   "variants": {
+    "original": {
+     "median": 0.9994,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "mp3_64k": {
+     "median": 0.9999,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "opus_24k": {
+     "median": 0.9998,
+     "frac_flagged": 1.0,
+     "windows": 2
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E07_033.wav",
+   "split": "calibration",
+   "sha256": "e8dcd22f752c2b57",
+   "variants": {
+    "original": {
+     "median": 0.992,
+     "frac_flagged": 1.0,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 0.9997,
+     "frac_flagged": 1.0,
+     "windows": 5
+    },
+    "opus_24k": {
+     "median": 0.9963,
+     "frac_flagged": 1.0,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "real_dub",
+   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E10_028.wav",
+   "split": "validation",
+   "sha256": "2e94f41e05b86463",
+   "variants": {
+    "original": {
+     "median": 0.4022,
+     "frac_flagged": 0.25,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 0.4878,
+     "frac_flagged": 0.5,
+     "windows": 4
+    },
+    "opus_24k": {
+     "median": 0.4143,
+     "frac_flagged": 0.25,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/xtts_athena_test.wav",
+   "split": "calibration",
+   "sha256": "d17152f1960d99cb",
+   "variants": {
+    "original": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "mp3_64k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "opus_24k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/voice-training/live_best250_tender_20261025.wav",
+   "split": "validation",
+   "sha256": "a3dc4ebb72b303ff",
+   "variants": {
+    "original": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 5
+    },
+    "mp3_64k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 5
+    },
+    "opus_24k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 5
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/voice-training/wholetext_samplemode_energetic_20261026.wav",
+   "split": "calibration",
+   "sha256": "f90a37c289536d79",
+   "variants": {
+    "original": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 1
+    },
+    "mp3_64k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 1
+    },
+    "opus_24k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 1
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/voice-training/xtts-ab-base-greeting.wav",
+   "split": "validation",
+   "sha256": "402c690094c6982b",
+   "variants": {
+    "original": {
+     "median": 0.9939,
+     "frac_flagged": 1.0,
+     "windows": 1
+    },
+    "mp3_64k": {
+     "median": 0.9991,
+     "frac_flagged": 1.0,
+     "windows": 1
+    },
+    "opus_24k": {
+     "median": 0.9484,
+     "frac_flagged": 1.0,
+     "windows": 1
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/voice-training/xtts-live-metal-medium.wav",
+   "split": "calibration",
+   "sha256": "380e6ebae7e65264",
+   "variants": {
+    "original": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "mp3_64k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "opus_24k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/voice-training/live_best250_wholetext_energetic_20261026.wav",
+   "split": "validation",
+   "sha256": "efbf8d68780279f0",
+   "variants": {
+    "original": {
+     "median": 0.9991,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "mp3_64k": {
+     "median": 0.9995,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "opus_24k": {
+     "median": 0.9994,
+     "frac_flagged": 1.0,
+     "windows": 2
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/voice-training/live_best250_fixed_short_20261026.wav",
+   "split": "calibration",
+   "sha256": "0d2bbabedc72fa65",
+   "variants": {
+    "original": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 1
+    },
+    "mp3_64k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 1
+    },
+    "opus_24k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 1
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/voice-training/xtts-ab-best250-medium.wav",
+   "split": "validation",
+   "sha256": "1c1907f149dd770e",
+   "variants": {
+    "original": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "mp3_64k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "opus_24k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/voice-training/live_best250_fixed_tender_20261026.wav",
+   "split": "calibration",
+   "sha256": "254e59000e911447",
+   "variants": {
+    "original": {
+     "median": 0.9999,
+     "frac_flagged": 1.0,
+     "windows": 3
+    },
+    "mp3_64k": {
+     "median": 0.9999,
+     "frac_flagged": 1.0,
+     "windows": 3
+    },
+    "opus_24k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 3
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/voice-training/xtts-ab-base-pauses.wav",
+   "split": "validation",
+   "sha256": "170e0bb61672d480",
+   "variants": {
+    "original": {
+     "median": 0.9999,
+     "frac_flagged": 1.0,
+     "windows": 3
+    },
+    "mp3_64k": {
+     "median": 0.9998,
+     "frac_flagged": 1.0,
+     "windows": 3
+    },
+    "opus_24k": {
+     "median": 0.9999,
+     "frac_flagged": 1.0,
+     "windows": 3
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/voice-training/xtts-ab-189-greeting.wav",
+   "split": "calibration",
+   "sha256": "d4db445aff5f6a34",
+   "variants": {
+    "original": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 1
+    },
+    "mp3_64k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 1
+    },
+    "opus_24k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 1
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/voice-training/wholetext_samplemode_tender_20261026.wav",
+   "split": "validation",
+   "sha256": "b93ed1c49b537dea",
+   "variants": {
+    "original": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 1
+    },
+    "mp3_64k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 1
+    },
+    "opus_24k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 1
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/voice-training/live_best250_wholetext_tender_20261026.wav",
+   "split": "calibration",
+   "sha256": "94171af3bdefecfa",
+   "variants": {
+    "original": {
+     "median": 0.9999,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "mp3_64k": {
+     "median": 0.9998,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "opus_24k": {
+     "median": 0.9999,
+     "frac_flagged": 1.0,
+     "windows": 2
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/voice-training/v7_live_test.wav",
+   "split": "validation",
+   "sha256": "94aedf00f25306fe",
+   "variants": {
+    "original": {
+     "median": 0.8792,
+     "frac_flagged": 1.0,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 0.8946,
+     "frac_flagged": 1.0,
+     "windows": 4
+    },
+    "opus_24k": {
+     "median": 0.8921,
+     "frac_flagged": 1.0,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/xtts_athena_test3.wav",
+   "split": "calibration",
+   "sha256": "31d2beb0cdf1de9d",
+   "variants": {
+    "original": {
+     "median": 0.9999,
+     "frac_flagged": 1.0,
+     "windows": 1
+    },
+    "mp3_64k": {
+     "median": 0.9998,
+     "frac_flagged": 1.0,
+     "windows": 1
+    },
+    "opus_24k": {
+     "median": 0.9998,
+     "frac_flagged": 1.0,
+     "windows": 1
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/voice-training/xtts-live-base-echo-medium.wav",
+   "split": "validation",
+   "sha256": "3c9152b8a2a4e3aa",
+   "variants": {
+    "original": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "mp3_64k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "opus_24k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/voice-training/xtts-live-metal-greeting.wav",
+   "split": "calibration",
+   "sha256": "a6810d39be939d03",
+   "variants": {
+    "original": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 1
+    },
+    "mp3_64k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 1
+    },
+    "opus_24k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 1
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/voice-training/v7_live_test3.wav",
+   "split": "validation",
+   "sha256": "6021bbfc6eb5e435",
+   "variants": {
+    "original": {
+     "median": 0.9963,
+     "frac_flagged": 1.0,
+     "windows": 3
+    },
+    "mp3_64k": {
+     "median": 0.9962,
+     "frac_flagged": 1.0,
+     "windows": 3
+    },
+    "opus_24k": {
+     "median": 0.9963,
+     "frac_flagged": 1.0,
+     "windows": 3
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/voice-training/xtts-live-base-echo-greeting.wav",
+   "split": "calibration",
+   "sha256": "230f271978ccf89c",
+   "variants": {
+    "original": {
+     "median": 0.9996,
+     "frac_flagged": 1.0,
+     "windows": 1
+    },
+    "mp3_64k": {
+     "median": 0.9997,
+     "frac_flagged": 1.0,
+     "windows": 1
+    },
+    "opus_24k": {
+     "median": 0.9947,
+     "frac_flagged": 1.0,
+     "windows": 1
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/voice-training/xtts-ab-base-medium.wav",
+   "split": "validation",
+   "sha256": "96c8bc8d18eadd92",
+   "variants": {
+    "original": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "mp3_64k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "opus_24k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/voice-training/v7_live_test2.wav",
+   "split": "calibration",
+   "sha256": "57dc3eff9c5c0c38",
+   "variants": {
+    "original": {
+     "median": 0.9998,
+     "frac_flagged": 1.0,
+     "windows": 4
+    },
+    "mp3_64k": {
+     "median": 0.9997,
+     "frac_flagged": 1.0,
+     "windows": 4
+    },
+    "opus_24k": {
+     "median": 0.9991,
+     "frac_flagged": 1.0,
+     "windows": 4
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/xtts_athena_gpu_test.wav",
+   "split": "validation",
+   "sha256": "3edf8f397dab7025",
+   "variants": {
+    "original": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "mp3_64k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "opus_24k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/voice-training/xtts-live-base-metal-medium.wav",
+   "split": "calibration",
+   "sha256": "ee20e05bd9c53538",
+   "variants": {
+    "original": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "mp3_64k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "opus_24k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/xtts_athena_test4.wav",
+   "split": "validation",
+   "sha256": "2bbbcac273a33f90",
+   "variants": {
+    "original": {
+     "median": 0.9999,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "mp3_64k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "opus_24k": {
+     "median": 0.9999,
+     "frac_flagged": 1.0,
+     "windows": 2
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/voice-training/xtts-live-base-medium.wav",
+   "split": "calibration",
+   "sha256": "6560b9ef08d7b1e1",
+   "variants": {
+    "original": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "mp3_64k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "opus_24k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/voice-training/xtts-ab-best250-greeting.wav",
+   "split": "validation",
+   "sha256": "1b3ada4d93410e25",
+   "variants": {
+    "original": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 1
+    },
+    "mp3_64k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 1
+    },
+    "opus_24k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 1
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/voice-training/xtts-ab-189-pauses.wav",
+   "split": "calibration",
+   "sha256": "65f75651a857921b",
+   "variants": {
+    "original": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "mp3_64k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "opus_24k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/voice-training/xtts-live-base-metal2-greeting.wav",
+   "split": "validation",
+   "sha256": "f4d64b67156d7812",
+   "variants": {
+    "original": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 1
+    },
+    "mp3_64k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 1
+    },
+    "opus_24k": {
+     "median": 0.9999,
+     "frac_flagged": 1.0,
+     "windows": 1
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/voice-training/xtts-live-base-metal2-medium.wav",
+   "split": "calibration",
+   "sha256": "60bca48979131733",
+   "variants": {
+    "original": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "mp3_64k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "opus_24k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/voice-training/xtts-ab-189-medium.wav",
+   "split": "validation",
+   "sha256": "95111643f58fd11d",
+   "variants": {
+    "original": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "mp3_64k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "opus_24k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/xtts_athena_test5.wav",
+   "split": "calibration",
+   "sha256": "08bbc72f8f75f580",
+   "variants": {
+    "original": {
+     "median": 0.9996,
+     "frac_flagged": 1.0,
+     "windows": 3
+    },
+    "mp3_64k": {
+     "median": 0.9993,
+     "frac_flagged": 1.0,
+     "windows": 3
+    },
+    "opus_24k": {
+     "median": 0.9994,
+     "frac_flagged": 1.0,
+     "windows": 3
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/voice-training/xtts-ab-best250-pauses.wav",
+   "split": "validation",
+   "sha256": "88b671fd49895e1a",
+   "variants": {
+    "original": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "mp3_64k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "opus_24k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/voice-training/xtts-live-base-greeting.wav",
+   "split": "calibration",
+   "sha256": "aa934d9fe216602b",
+   "variants": {
+    "original": {
+     "median": 0.5841,
+     "frac_flagged": 1.0,
+     "windows": 1
+    },
+    "mp3_64k": {
+     "median": 0.8933,
+     "frac_flagged": 1.0,
+     "windows": 1
+    },
+    "opus_24k": {
+     "median": 0.9558,
+     "frac_flagged": 1.0,
+     "windows": 1
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/voice-training/live_189_rollback_20261026.wav",
+   "split": "validation",
+   "sha256": "902d729555206b75",
+   "variants": {
+    "original": {
+     "median": 0.9999,
+     "frac_flagged": 1.0,
+     "windows": 3
+    },
+    "mp3_64k": {
+     "median": 0.9999,
+     "frac_flagged": 1.0,
+     "windows": 3
+    },
+    "opus_24k": {
+     "median": 0.9999,
+     "frac_flagged": 1.0,
+     "windows": 3
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/voice-training/xtts-test-74s-ref.wav",
+   "split": "calibration",
+   "sha256": "1b3ada4d93410e25",
+   "variants": {
+    "original": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 1
+    },
+    "mp3_64k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 1
+    },
+    "opus_24k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 1
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/voice-training/xtts-live-base-metal-greeting.wav",
+   "split": "validation",
+   "sha256": "b8553360490ebfb2",
+   "variants": {
+    "original": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 1
+    },
+    "mp3_64k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 1
+    },
+    "opus_24k": {
+     "median": 0.9997,
+     "frac_flagged": 1.0,
+     "windows": 1
+    }
+   }
+  },
+  {
+   "label": "ai_xtts",
+   "path": "/home/hatch/workspace/xtts_athena_test6.wav",
+   "split": "calibration",
+   "sha256": "0f03362bf0371494",
+   "variants": {
+    "original": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "mp3_64k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    },
+    "opus_24k": {
+     "median": 1.0,
+     "frac_flagged": 1.0,
+     "windows": 2
+    }
+   }
+  }
+ ],
+ "band_rationale": "Likely threshold raised 0.85->0.99: validation dub FP 13/20 at 0.85 vs 9/20 at 0.99, AI TP 18/18 vs 17/18. No threshold separates studio dub from XTTS (dub median 0.99, AI 1.0; AUC 0.87 validation) - Likely synthetic is only defensible outside studio/dubbed speech. Likely-real 0.15 kept: no AI below 0.58, but FLEURS clean speech reached 0.53, so real-side abstention is wide by design."
+}

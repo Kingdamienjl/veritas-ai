@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Veritas AI — Media Forensics</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0d1117">
+<link rel="icon" href="/icons/icon-192.png">
+<style>
+:root{--bg:#0d1117;--card:#161b22;--line:#30363d;--tx:#e6edf3;--mut:#8b949e;--acc:#d29922;--bad:#f85149;--good:#3fb950;--warn:#d29922}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.5 system-ui,sans-serif}
+.wrap{max-width:880px;margin:0 auto;padding:24px 16px 64px}
+h1{font-size:28px;margin:0}h1 span{color:var(--acc)} .sub{color:var(--mut);margin:4px 0 20px}
+#drop{border:2px dashed var(--line);border-radius:14px;padding:40px 20px;text-align:center;cursor:pointer;background:var(--card)}
+#drop.over{border-color:var(--acc)} #drop b{color:var(--acc)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;margin-top:18px}
+.verdict{font-size:24px;font-weight:700}.basis{color:var(--mut)}
+.bar{height:10px;background:#21262d;border-radius:5px;position:relative;margin:14px 0 6px}
+.bar i{position:absolute;top:-3px;width:4px;height:16px;background:var(--tx);border-radius:2px}
+.bands{display:flex;justify-content:space-between;color:var(--mut);font-size:12px}
+table{width:100%;border-collapse:collapse}td,th{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+td:first-child{color:var(--mut);width:38%} .mono{font-family:ui-monospace,monospace;font-size:13px;word-break:break-all}
+.warn{color:var(--warn)} .finding b{color:var(--acc)} img#prev{max-width:100%;max-height:360px;border-radius:10px;display:block;margin:0 auto}
+button{background:var(--acc);color:#111;border:0;border-radius:8px;padding:9px 16px;font-weight:600;cursor:pointer}
+.small{color:var(--mut);font-size:13px} a{color:var(--acc)}
+</style></head><body><div class="wrap">
+<h1>VERITAS <span>AI</span></h1>
+<p class="sub">Media forensics · Images · audio · video · validated C2PA · two detectors. Signals are shown separately — no single fused score, and <b>inconclusive is a real answer</b>. A detector score is evidence, never proof.</p>
+<div id="drop"><b>Drop media</b> or tap to choose — one file, or a batch<br><span class="small">JPG / PNG / WebP · WAV / MP3 / FLAC · MP4 / MOV / WebM · analyzed in memory, bytes never stored</span>
+<input type="file" id="file" accept="image/*,audio/*,video/*" multiple hidden></div>
+<div id="out"></div>
+<div class="card"><h3>History</h3><div id="hist" class="small">—</div></div>
+<p class="small">Model: Community Forensics ViT-S/16 384 (MIT), FP32 ONNX on CPU + INT8 stability check · crop &amp; laundering spread · EXIF/PNG/XMP/C2PA provenance · SHA-256 + dHash. Bands calibrated Phase 0; second detector + validated C2PA Phase 4; installable PWA + batch Phase 5.</p>
+</div>
+<script>
+const $=s=>document.querySelector(s), drop=$('#drop'), file=$('#file');
+drop.onclick=()=>file.click();
+['dragover','dragleave','drop'].forEach(e=>drop.addEventListener(e,ev=>{ev.preventDefault();drop.classList.toggle('over',e==='dragover');
+  if(e==='drop'&&ev.dataTransfer.files.length)runFiles([...ev.dataTransfer.files]);}));
+file.onchange=()=>file.files.length&&runFiles([...file.files]);
+let last=null, batchResults=[];
+const apiHeaders=()=>{const k=localStorage.getItem('veritas_key');
+  return k?{'Content-Type':'application/json','X-API-Key':k}:{'Content-Type':'application/json'};};
+async function runFiles(files){
+  if(files.length===1)return run(files[0]);
+  batchResults=[];
+  for(let i=0;i<files.length;i++){
+    $('#out').innerHTML='<div class="card">Batch '+(i+1)+'/'+files.length+': '+files[i].name+' …</div>'+
+      batchTable();
+    try{
+      const b64=await new Promise(r=>{const fr=new FileReader();fr.onload=()=>r(fr.result.split(',')[1]);fr.readAsDataURL(files[i]);});
+      const res=await fetch('/api/analyze',{method:'POST',headers:apiHeaders(),
+        body:JSON.stringify({filename:files[i].name,data_b64:b64})});
+      const r=await res.json();
+      batchResults.push(res.ok?{filename:files[i].name,media_type:r.media_type||'image',
+        verdict:r.verdict.label,basis:r.verdict.basis,sha256:r.sha256,
+        agreement:(r.evidence||{}).detector_agreement||''}
+        :{filename:files[i].name,verdict:'ERROR',basis:r.error||'failed'});
+    }catch(e){batchResults.push({filename:files[i].name,verdict:'ERROR',basis:String(e)});}
+  }
+  const counts={};batchResults.forEach(r=>counts[r.verdict]=(counts[r.verdict]||0)+1);
+  $('#out').innerHTML='<div class="card"><div class="verdict">Batch complete: '+batchResults.length+' files</div>'+
+    '<p class="small">'+Object.entries(counts).map(([k,v])=>k+': '+v).join(' · ')+'</p>'+batchTable()+
+    '<p><button onclick="dlBatch(\'json\')">Download batch JSON</button> '+
+    '<button onclick="dlBatch(\'csv\')">Download batch CSV</button></p></div>';
+  hist();
+}
+function batchTable(){
+  if(!batchResults.length)return '';
+  return '<table><tr><th>File</th><th>Verdict</th><th>Agreement</th></tr>'+
+    batchResults.map(r=>'<tr><td>'+r.filename+'</td><td><b>'+r.verdict+'</b><br><span class="small">'+(r.basis||'')+'</span></td><td>'+(r.agreement||'')+'</td></tr>').join('')+'</table>';
+}
+function dlBatch(kind){
+  let body,type,name;
+  if(kind==='csv'){body='filename,media_type,verdict,agreement,sha256,basis\n'+
+    batchResults.map(r=>[r.filename,r.media_type||'',r.verdict,r.agreement||'',r.sha256||'',
+      '"'+String(r.basis||'').replace(/"/g,'""')+'"'].join(',')).join('\n');
+    type='text/csv';name='veritas-batch.csv';}
+  else{body=JSON.stringify(batchResults,null,2);type='application/json';name='veritas-batch.json';}
+  const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([body],{type}));
+  a.download=name;a.click();
+}
+async function run(f){
+  $('#out').innerHTML='<div class="card">Analyzing '+f.name+' …</div>';
+  const b64=await new Promise(r=>{const fr=new FileReader();fr.onload=()=>r(fr.result.split(',')[1]);fr.readAsDataURL(f);});
+  const res=await fetch('/api/analyze',{method:'POST',headers:apiHeaders(),
+    body:JSON.stringify({filename:f.name,data_b64:b64})});
+  const r=await res.json(); last=r;
+  if(!res.ok){$('#out').innerHTML='<div class="card warn">'+(r.error||'failed')+'</div>';return;}
+
+
+  if(r.media_type==='video'){
+    const color=r.verdict.label.includes('AI')?'var(--bad)':r.verdict.label.includes('real')?'var(--good)':'var(--warn)';
+    const fr=r.frames.map(fr=>'<tr><td>'+fr.time_s+'s</td><td><div style="background:#21262d;height:10px;border-radius:5px"><div style="height:10px;border-radius:5px;width:'+Math.max(2,Math.min(100,(fr.logit+14)/28*100))+'%;background:'+(fr.logit>=-5?'var(--bad)':fr.logit>-8.5?'var(--warn)':'var(--good)')+'"></div></div></td><td>'+fr.logit+' · '+fr.band+'</td></tr>').join('');
+    $('#out').innerHTML=`<div class="card">
+      <div class="verdict" style="color:${color}">${r.verdict.label}</div>
+      <div class="basis">${r.verdict.basis}</div>
+      <p class="small">${r.filename} · ${r.codec||''} ${r.width}×${r.height} · ${r.duration_s}s · median frame logit <b>${r.model.median_logit}</b> · ${Math.round(r.model.frac_frames_ai_side*100)}% frames AI-side</p>
+      <img style="width:100%;border-radius:10px" src="data:image/jpeg;base64,${r.contact_sheet_jpg_b64}" alt="sampled frames">
+      <p class="small">Sampled frames · scene cuts est. ${r.temporal.scene_cuts_estimate}</p>
+      ${r.audio&&r.audio.verdict?'<p class="finding"><b>Audio track: '+r.audio.verdict.label+'</b><br><span class="small">median spoof prob '+r.audio.median_spoof_prob+' · '+r.audio.note+'</span></p>':''}
+      ${r.warnings.map(w=>'<p class="warn">⚠ '+w+'</p>').join('')}
+      <table><tr><th>Time</th><th>Frame logit (−14…+14)</th><th></th></tr>${fr}</table>
+      <p class="small mono">SHA-256 ${r.sha256}</p>
+      <p><button onclick="dl()">Download JSON report</button></p></div>`;
+    hist(); return;
+  }
+  if(r.media_type==='audio'){
+    const color=r.verdict.label.includes('synthetic')||r.verdict.label.includes('AI-')?'var(--bad)':r.verdict.label.includes('real')?'var(--good)':'var(--warn)';
+    const seg=r.segments.map(sg=>'<tr><td>'+sg.start_s+'–'+sg.end_s+'s</td><td><div style="background:#21262d;height:10px;border-radius:5px"><div style="height:10px;border-radius:5px;width:'+Math.round(sg.spoof_prob*100)+'%;background:'+(sg.spoof_prob>0.65?'var(--bad)':sg.spoof_prob>0.35?'var(--warn)':'var(--good)')+'"></div></div></td><td>'+sg.spoof_prob+(sg.near_silence?' (silence)':'')+'</td></tr>').join('');
+    $('#out').innerHTML=`<div class="card">
+      <div class="verdict" style="color:${color}">${r.verdict.label}</div>
+      <div class="basis">${r.verdict.basis}</div>
+      <p class="small">${r.filename} · ${r.format||''} ${r.codec||''} · ${r.duration_s}s · ${r.sample_rate||''}Hz · median spoof prob <b>${r.model.median_spoof_prob}</b> · ${Math.round(r.model.frac_windows_flagged*100)}% windows flagged</p>
+      <img style="width:100%;border-radius:10px" src="data:image/png;base64,${r.spectrogram_png_b64}" alt="spectrogram">
+      <p class="small">Spectrogram (0–8kHz, time →)</p>
+      ${r.warnings.map(w=>'<p class="warn">⚠ '+w+'</p>').join('')}
+      ${r.provenance.findings.map(f=>'<p class="finding"><b>'+f.signal+'</b><br><span class="small">'+f.detail+'</span></p>').join('')}
+      <table><tr><th>Window</th><th>Spoof probability</th><th></th></tr>${seg}</table>
+      <p class="small mono">SHA-256 ${r.sha256}</p>
+      <p><button onclick="dl()">Download JSON report</button></p></div>`;
+    hist(); return;
+  }
+  const url=URL.createObjectURL(f);
+  const logit=r.model.logit, pct=Math.max(0,Math.min(100,(logit+14)/26*100));
+  const color=r.verdict.label.includes('AI')?'var(--bad)':r.verdict.label.includes('real')?'var(--good)':'var(--warn)';
+  const rows=[
+    ['File',r.filename+' · '+r.format+' · '+r.width+'×'+r.height+' · '+(r.bytes/1024).toFixed(0)+' KB'],
+    ['Model logit / score',logit+' / '+r.model.score+' <span class="small">(raw sigmoid, not a probability)</span>'],
+    ['INT8 stability score',r.stability.int8_score],
+    ['Crop scores',Object.entries(r.stability.crop_scores).map(([k,v])=>k+' '+v).join(' · ')],
+    ['Laundered scores','JPEG q85 '+r.stability.laundered_scores.jpeg_q85+' · resize 50% '+r.stability.laundered_scores.resize_50pct],
+    ['C2PA present',r.provenance.c2pa_present?'yes — see validation above':'no — absence proves nothing'],
+    ['DigitalSourceType',r.provenance.digital_source_type||'—'],
+    ['SHA-256','<span class="mono">'+r.sha256+'</span>'],
+    ['dHash','<span class="mono">'+r.dhash+'</span>'],
+    ['Elapsed',r.elapsed_s+'s (CPU)']];
+  $('#out').innerHTML=`<div class="card"><img id="prev" src="${url}">
+    <div class="verdict" style="color:${color}">${r.verdict.label}</div>
+    <div class="basis">${r.verdict.basis}</div>
+    <div class="bar"><i style="left:${pct}%"></i></div>
+    <div class="bands"><span>logit −14 · likely real</span><span>${window._bands?window._bands.inconclusive_low+'…'+window._bands.suspected+' inconclusive':'inconclusive band'}</span><span>${window._bands?'≥'+window._bands.likely_ai+' likely AI':'likely AI'}</span></div>
+    ${r.warnings.map(w=>'<p class="warn">⚠ '+w+'</p>').join('')}
+    ${r.evidence?'<p class="small">Detector agreement: <b>'+r.evidence.detector_agreement+'</b></p><table><tr><th>Signal</th><th>Stance</th><th>Detail</th></tr>'+r.evidence.signals.map(e=>'<tr><td>'+e.signal+'</td><td>'+e.stance+'</td><td class="small">'+e.detail+'</td></tr>').join('')+'</table>':''}
+    ${r.provenance.c2pa_validation&&r.provenance.c2pa_validation.present?'<p class="finding"><b>C2PA: '+r.provenance.c2pa_validation.validation_state+'</b> · '+r.provenance.c2pa_validation.claim_generator+' · signer '+r.provenance.c2pa_validation.signer+' (trusted: '+r.provenance.c2pa_validation.signer_trusted+')</p>':''}
+    <table>${rows.map(([k,v])=>'<tr><td>'+k+'</td><td>'+v+'</td></tr>').join('')}</table>
+    <p><button onclick="dl()">Download JSON report</button></p></div>`;
+  hist();
+}
+function dl(){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(last,null,2)],{type:'application/json'}));
+  a.download='veritas-report.json';a.click();}
+async function hist(){const h=await(await fetch('/api/history',{headers:apiHeaders()})).json();
+  $('#hist').innerHTML=h.length?h.map(x=>new Date(x.ts*1000).toLocaleString()+' · '+x.filename+' · logit '+x.logit+' · <b>'+x.verdict+'</b>').join('<br>'):'No analyses yet.';}
+hist();
+fetch('/api/bands',{headers:apiHeaders()}).then(r=>r.json()).then(d=>window._bands=d.bands).catch(()=>{});
+if('serviceWorker' in navigator)navigator.serviceWorker.register('/sw.js').catch(()=>{});
+</script></body></html>
