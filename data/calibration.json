@@ -1,1620 +1,1620 @@
 {
-  "generated": "2026-12-19 23:35 EST",
-  "seed": 42,
-  "cap_per_class": 60,
-  "label_rule": "real=camera EXIF, ai=generation provenance; ambiguous excluded (selection bias noted)",
-  "n_sources": 120,
-  "bands": {
-    "likely_ai": -5.0,
-    "suspected": -6.5,
-    "inconclusive_low": -8.5,
-    "likely_real": -10.5
-  },
-  "calibration": {
-    "original": {
-      "n_real": 30,
-      "n_ai": 30,
-      "auc": 0.9778,
-      "real_logit_median": -10.68,
-      "ai_logit_median": -3.06,
-      "real_logit_max": -5.22,
-      "ai_logit_min": -7.78,
-      "band_counts": {
-        "real": {
-          "Likely real": 16,
-          "Inconclusive": 4,
-          "Probably real": 9,
-          "Suspected AI-generated": 1
-        },
-        "ai": {
-          "Likely AI-generated": 20,
-          "Suspected AI-generated": 6,
-          "Inconclusive": 4
-        }
-      }
+ "generated": "2026-12-19 23:35 EST",
+ "seed": 42,
+ "cap_per_class": 60,
+ "label_rule": "real=camera EXIF, ai=generation provenance; ambiguous excluded (selection bias noted)",
+ "n_sources": 120,
+ "bands": {
+  "likely_ai": -5.0,
+  "suspected": -6.5,
+  "inconclusive_low": -8.5,
+  "likely_real": -10.5
+ },
+ "calibration": {
+  "original": {
+   "n_real": 30,
+   "n_ai": 30,
+   "auc": 0.9778,
+   "real_logit_median": -10.68,
+   "ai_logit_median": -3.06,
+   "real_logit_max": -5.22,
+   "ai_logit_min": -7.78,
+   "band_counts": {
+    "real": {
+     "Likely real": 16,
+     "Inconclusive": 4,
+     "Probably real": 9,
+     "Suspected AI-generated": 1
     },
-    "jpeg_q85": {
-      "n_real": 30,
-      "n_ai": 30,
-      "auc": 0.9744,
-      "real_logit_median": -10.69,
-      "ai_logit_median": -3.71,
-      "real_logit_max": -5.21,
-      "ai_logit_min": -8.05,
-      "band_counts": {
-        "real": {
-          "Likely real": 16,
-          "Inconclusive": 2,
-          "Probably real": 9,
-          "Suspected AI-generated": 3
-        },
-        "ai": {
-          "Likely AI-generated": 19,
-          "Inconclusive": 5,
-          "Suspected AI-generated": 6
-        }
-      }
-    },
-    "resize_50pct": {
-      "n_real": 30,
-      "n_ai": 30,
-      "auc": 0.9756,
-      "real_logit_median": -10.9,
-      "ai_logit_median": -3.44,
-      "real_logit_max": -5.81,
-      "ai_logit_min": -7.96,
-      "band_counts": {
-        "real": {
-          "Likely real": 18,
-          "Inconclusive": 2,
-          "Probably real": 7,
-          "Suspected AI-generated": 3
-        },
-        "ai": {
-          "Likely AI-generated": 21,
-          "Suspected AI-generated": 5,
-          "Inconclusive": 4
-        }
-      }
-    },
-    "social_1080_q80": {
-      "n_real": 30,
-      "n_ai": 30,
-      "auc": 0.9811,
-      "real_logit_median": -10.89,
-      "ai_logit_median": -4.02,
-      "real_logit_max": -5.01,
-      "ai_logit_min": -7.94,
-      "band_counts": {
-        "real": {
-          "Likely real": 19,
-          "Probably real": 6,
-          "Suspected AI-generated": 1,
-          "Inconclusive": 4
-        },
-        "ai": {
-          "Likely AI-generated": 17,
-          "Inconclusive": 5,
-          "Suspected AI-generated": 8
-        }
-      }
+    "ai": {
+     "Likely AI-generated": 20,
+     "Suspected AI-generated": 6,
+     "Inconclusive": 4
     }
+   }
   },
-  "validation": {
-    "original": {
-      "n_real": 30,
-      "n_ai": 30,
-      "auc": 0.9433,
-      "real_logit_median": -10.09,
-      "ai_logit_median": -3.62,
-      "real_logit_max": -5.26,
-      "ai_logit_min": -10.27,
-      "band_counts": {
-        "real": {
-          "Likely real": 13,
-          "Suspected AI-generated": 2,
-          "Probably real": 10,
-          "Inconclusive": 5
-        },
-        "ai": {
-          "Likely AI-generated": 20,
-          "Suspected AI-generated": 2,
-          "Probably real": 3,
-          "Inconclusive": 5
-        }
-      }
+  "jpeg_q85": {
+   "n_real": 30,
+   "n_ai": 30,
+   "auc": 0.9744,
+   "real_logit_median": -10.69,
+   "ai_logit_median": -3.71,
+   "real_logit_max": -5.21,
+   "ai_logit_min": -8.05,
+   "band_counts": {
+    "real": {
+     "Likely real": 16,
+     "Inconclusive": 2,
+     "Probably real": 9,
+     "Suspected AI-generated": 3
     },
-    "jpeg_q85": {
-      "n_real": 30,
-      "n_ai": 30,
-      "auc": 0.92,
-      "real_logit_median": -10.09,
-      "ai_logit_median": -4.31,
-      "real_logit_max": -5.18,
-      "ai_logit_min": -11.08,
-      "band_counts": {
-        "real": {
-          "Likely real": 13,
-          "Suspected AI-generated": 2,
-          "Probably real": 10,
-          "Inconclusive": 5
-        },
-        "ai": {
-          "Likely AI-generated": 18,
-          "Suspected AI-generated": 4,
-          "Probably real": 2,
-          "Inconclusive": 5,
-          "Likely real": 1
-        }
-      }
-    },
-    "resize_50pct": {
-      "n_real": 30,
-      "n_ai": 30,
-      "auc": 0.9378,
-      "real_logit_median": -10.55,
-      "ai_logit_median": -3.73,
-      "real_logit_max": -4.76,
-      "ai_logit_min": -10.48,
-      "band_counts": {
-        "real": {
-          "Likely real": 15,
-          "Inconclusive": 5,
-          "Probably real": 9,
-          "Likely AI-generated": 1
-        },
-        "ai": {
-          "Likely AI-generated": 20,
-          "Suspected AI-generated": 2,
-          "Probably real": 3,
-          "Inconclusive": 5
-        }
-      }
-    },
-    "social_1080_q80": {
-      "n_real": 30,
-      "n_ai": 30,
-      "auc": 0.9067,
-      "real_logit_median": -10.55,
-      "ai_logit_median": -4.44,
-      "real_logit_max": -3.49,
-      "ai_logit_min": -11.57,
-      "band_counts": {
-        "real": {
-          "Likely real": 15,
-          "Inconclusive": 7,
-          "Probably real": 5,
-          "Suspected AI-generated": 2,
-          "Likely AI-generated": 1
-        },
-        "ai": {
-          "Likely AI-generated": 21,
-          "Inconclusive": 6,
-          "Likely real": 2,
-          "Probably real": 1
-        }
-      }
+    "ai": {
+     "Likely AI-generated": 19,
+     "Inconclusive": 5,
+     "Suspected AI-generated": 6
     }
+   }
   },
-  "all": {
-    "original": {
-      "n_real": 60,
-      "n_ai": 60,
-      "auc": 0.9633,
-      "real_logit_median": -10.34,
-      "ai_logit_median": -3.4,
-      "real_logit_max": -5.22,
-      "ai_logit_min": -10.27,
-      "band_counts": {
-        "real": {
-          "Likely real": 29,
-          "Suspected AI-generated": 3,
-          "Inconclusive": 9,
-          "Probably real": 19
-        },
-        "ai": {
-          "Likely AI-generated": 40,
-          "Suspected AI-generated": 8,
-          "Inconclusive": 9,
-          "Probably real": 3
-        }
-      }
+  "resize_50pct": {
+   "n_real": 30,
+   "n_ai": 30,
+   "auc": 0.9756,
+   "real_logit_median": -10.9,
+   "ai_logit_median": -3.44,
+   "real_logit_max": -5.81,
+   "ai_logit_min": -7.96,
+   "band_counts": {
+    "real": {
+     "Likely real": 18,
+     "Inconclusive": 2,
+     "Probably real": 7,
+     "Suspected AI-generated": 3
     },
-    "jpeg_q85": {
-      "n_real": 60,
-      "n_ai": 60,
-      "auc": 0.9503,
-      "real_logit_median": -10.35,
-      "ai_logit_median": -3.89,
-      "real_logit_max": -5.18,
-      "ai_logit_min": -11.08,
-      "band_counts": {
-        "real": {
-          "Likely real": 29,
-          "Suspected AI-generated": 5,
-          "Inconclusive": 7,
-          "Probably real": 19
-        },
-        "ai": {
-          "Likely AI-generated": 37,
-          "Inconclusive": 10,
-          "Suspected AI-generated": 10,
-          "Probably real": 2,
-          "Likely real": 1
-        }
-      }
-    },
-    "resize_50pct": {
-      "n_real": 60,
-      "n_ai": 60,
-      "auc": 0.9586,
-      "real_logit_median": -10.8,
-      "ai_logit_median": -3.48,
-      "real_logit_max": -4.76,
-      "ai_logit_min": -10.48,
-      "band_counts": {
-        "real": {
-          "Likely real": 33,
-          "Inconclusive": 7,
-          "Probably real": 16,
-          "Suspected AI-generated": 3,
-          "Likely AI-generated": 1
-        },
-        "ai": {
-          "Likely AI-generated": 41,
-          "Suspected AI-generated": 7,
-          "Inconclusive": 9,
-          "Probably real": 3
-        }
-      }
-    },
-    "social_1080_q80": {
-      "n_real": 60,
-      "n_ai": 60,
-      "auc": 0.9486,
-      "real_logit_median": -10.8,
-      "ai_logit_median": -4.22,
-      "real_logit_max": -3.49,
-      "ai_logit_min": -11.57,
-      "band_counts": {
-        "real": {
-          "Likely real": 34,
-          "Inconclusive": 11,
-          "Probably real": 11,
-          "Suspected AI-generated": 3,
-          "Likely AI-generated": 1
-        },
-        "ai": {
-          "Likely AI-generated": 38,
-          "Inconclusive": 11,
-          "Suspected AI-generated": 8,
-          "Likely real": 2,
-          "Probably real": 1
-        }
-      }
+    "ai": {
+     "Likely AI-generated": 21,
+     "Suspected AI-generated": 5,
+     "Inconclusive": 4
     }
+   }
   },
-  "rows": [
-    {
-      "path": "/home/hatch/workspace/user/files/27a2889d-6500-4c3b-95f4-5e3de017b95e_9_09od.jpg",
-      "label": "real",
-      "split": "calibration",
-      "logits": {
-        "original": -12.331,
-        "jpeg_q85": -12.2601,
-        "resize_50pct": -13.632,
-        "social_1080_q80": -13.1782
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/b9c8adfb-0429-4bff-b4ef-f0b01d71526d_19_gx31.jpg",
-      "label": "real",
-      "split": "validation",
-      "logits": {
-        "original": -12.3516,
-        "jpeg_q85": -12.3616,
-        "resize_50pct": -12.7521,
-        "social_1080_q80": -12.4674
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/18254e06-2e69-4e0a-8d37-50619d1da60b_14_m0y3.jpg",
-      "label": "real",
-      "split": "calibration",
-      "logits": {
-        "original": -11.1231,
-        "jpeg_q85": -11.0633,
-        "resize_50pct": -11.2388,
-        "social_1080_q80": -11.9359
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/35f00142-3de2-4e15-b9e5-8d0e479d2679_3_4tip.jpg",
-      "label": "real",
-      "split": "validation",
-      "logits": {
-        "original": -6.1991,
-        "jpeg_q85": -6.1482,
-        "resize_50pct": -6.9335,
-        "social_1080_q80": -6.772
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/1acd5584-2bc7-4ff1-bf26-e81c275e389b_41_l8mo.jpg",
-      "label": "real",
-      "split": "calibration",
-      "logits": {
-        "original": -7.7226,
-        "jpeg_q85": -7.7262,
-        "resize_50pct": -7.5087,
-        "social_1080_q80": -8.9332
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/23925_6_mi3a.jpg",
-      "label": "real",
-      "split": "validation",
-      "logits": {
-        "original": -10.3769,
-        "jpeg_q85": -10.4035,
-        "resize_50pct": -11.9639,
-        "social_1080_q80": -9.1337
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/9101c215-2784-45c8-a62c-aedf7b445c93_26_nxr8.jpg",
-      "label": "real",
-      "split": "calibration",
-      "logits": {
-        "original": -9.3483,
-        "jpeg_q85": -9.1653,
-        "resize_50pct": -9.3325,
-        "social_1080_q80": -10.3565
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/27039_3_6fq1.jpg",
-      "label": "real",
-      "split": "validation",
-      "logits": {
-        "original": -13.8377,
-        "jpeg_q85": -13.8172,
-        "resize_50pct": -14.1699,
-        "social_1080_q80": -13.5499
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/241697ed-7723-4abd-a3a7-f2f7129045cc_10_vx4u.jpg",
-      "label": "real",
-      "split": "calibration",
-      "logits": {
-        "original": -10.2994,
-        "jpeg_q85": -10.1797,
-        "resize_50pct": -10.419,
-        "social_1080_q80": -11.0382
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/9f04ef30-ab40-4284-b81c-6b24f88e8a5f_13_1tlk.jpg",
-      "label": "real",
-      "split": "validation",
-      "logits": {
-        "original": -7.4768,
-        "jpeg_q85": -7.462,
-        "resize_50pct": -7.4732,
-        "social_1080_q80": -6.3688
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/89469f91-215f-4295-b524-a4a01181fe5f_30_rysu.jpg",
-      "label": "real",
-      "split": "calibration",
-      "logits": {
-        "original": -11.5042,
-        "jpeg_q85": -11.4332,
-        "resize_50pct": -11.3124,
-        "social_1080_q80": -12.765
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/ce8298a6-f303-4b5b-a523-b433dfd5a1fd_16_be0i.jpg",
-      "label": "real",
-      "split": "validation",
-      "logits": {
-        "original": -8.043,
-        "jpeg_q85": -8.0332,
-        "resize_50pct": -8.9712,
-        "social_1080_q80": -7.9341
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/26239_2_372g.jpg",
-      "label": "real",
-      "split": "calibration",
-      "logits": {
-        "original": -10.8014,
-        "jpeg_q85": -10.8398,
-        "resize_50pct": -11.64,
-        "social_1080_q80": -10.5146
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/5577b157-9e48-49f5-8105-66f4f76c8690_23_i5fd.jpg",
-      "label": "real",
-      "split": "validation",
-      "logits": {
-        "original": -9.8671,
-        "jpeg_q85": -9.8594,
-        "resize_50pct": -10.8038,
-        "social_1080_q80": -10.2699
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/a52909c5-efc4-44fa-a71e-d46c67b9188f_22_7wzn.jpg",
-      "label": "real",
-      "split": "calibration",
-      "logits": {
-        "original": -12.4357,
-        "jpeg_q85": -12.3653,
-        "resize_50pct": -12.5256,
-        "social_1080_q80": -12.1328
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/1f3bf1d4-5df0-4631-8d15-b3ebdc5474dc_2_js6d.jpg",
-      "label": "real",
-      "split": "validation",
-      "logits": {
-        "original": -7.2153,
-        "jpeg_q85": -7.267,
-        "resize_50pct": -7.2205,
-        "social_1080_q80": -3.4948
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/49b42864-e896-4eb7-b2a7-c0c09854e874_7_pdyl.jpg",
-      "label": "real",
-      "split": "calibration",
-      "logits": {
-        "original": -9.4399,
-        "jpeg_q85": -8.8885,
-        "resize_50pct": -9.7662,
-        "social_1080_q80": -9.545
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/f17f2168-c98c-4ee5-9027-0b8ca5c945ad_3_fy88.jpg",
-      "label": "real",
-      "split": "validation",
-      "logits": {
-        "original": -7.6272,
-        "jpeg_q85": -7.5586,
-        "resize_50pct": -7.5068,
-        "social_1080_q80": -8.2311
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/5e774612-a920-4056-a404-2bb911fbee86_21_vzsg.jpg",
-      "label": "real",
-      "split": "calibration",
-      "logits": {
-        "original": -5.2249,
-        "jpeg_q85": -5.2096,
-        "resize_50pct": -5.8052,
-        "social_1080_q80": -5.0124
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/67e5e7f1-922b-4c7f-931d-1e1fd39a0fa3_24_awf4.jpg",
-      "label": "real",
-      "split": "validation",
-      "logits": {
-        "original": -9.3807,
-        "jpeg_q85": -9.5004,
-        "resize_50pct": -9.585,
-        "social_1080_q80": -10.814
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/4b417cae-b296-4c72-b4bb-c3d2adc445cd_18_xm5i.jpg",
-      "label": "real",
-      "split": "calibration",
-      "logits": {
-        "original": -9.6121,
-        "jpeg_q85": -9.3808,
-        "resize_50pct": -9.6231,
-        "social_1080_q80": -10.4921
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/26238_3_xhyo.jpg",
-      "label": "real",
-      "split": "validation",
-      "logits": {
-        "original": -10.9353,
-        "jpeg_q85": -11.0247,
-        "resize_50pct": -10.7985,
-        "social_1080_q80": -11.819
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/df156d4c-4e49-4ed5-84c4-b4ec218ba68c_4_09xn.jpg",
-      "label": "real",
-      "split": "calibration",
-      "logits": {
-        "original": -7.5774,
-        "jpeg_q85": -7.4761,
-        "resize_50pct": -6.269,
-        "social_1080_q80": -8.162
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/359cc1d3-5da7-419f-9d6d-7763d35864d8_4_wawo.jpg",
-      "label": "real",
-      "split": "validation",
-      "logits": {
-        "original": -12.7908,
-        "jpeg_q85": -12.8571,
-        "resize_50pct": -13.0273,
-        "social_1080_q80": -13.2311
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/0250fcc2-8650-49f7-9a7b-e799e71e876c_21_okob.jpg",
-      "label": "real",
-      "split": "calibration",
-      "logits": {
-        "original": -9.787,
-        "jpeg_q85": -9.8151,
-        "resize_50pct": -9.6728,
-        "social_1080_q80": -10.93
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/4f94e28a-a84d-4368-853c-3b0ba58d2b82_5_sslw.jpg",
-      "label": "real",
-      "split": "validation",
-      "logits": {
-        "original": -11.1632,
-        "jpeg_q85": -10.9101,
-        "resize_50pct": -10.6097,
-        "social_1080_q80": -11.6038
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/99daa20a-c09c-49ed-a02d-4bd424203856_34_vhsp.jpg",
-      "label": "real",
-      "split": "calibration",
-      "logits": {
-        "original": -12.0023,
-        "jpeg_q85": -11.9173,
-        "resize_50pct": -11.9849,
-        "social_1080_q80": -10.8527
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/676a0f27-5da0-4f0c-82d3-a8a365a60c7f_0_w77d.jpg",
-      "label": "real",
-      "split": "validation",
-      "logits": {
-        "original": -12.3352,
-        "jpeg_q85": -12.242,
-        "resize_50pct": -12.0185,
-        "social_1080_q80": -13.0682
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/56c9faa9-b875-47ad-b35c-572504fef48f_2_k90e.jpg",
-      "label": "real",
-      "split": "calibration",
-      "logits": {
-        "original": -13.5936,
-        "jpeg_q85": -13.3452,
-        "resize_50pct": -13.3602,
-        "social_1080_q80": -13.1396
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/5eac586f-d50d-4528-9e0a-2c657556364d_29_c80s.jpg",
-      "label": "real",
-      "split": "validation",
-      "logits": {
-        "original": -12.4274,
-        "jpeg_q85": -12.2935,
-        "resize_50pct": -12.8076,
-        "social_1080_q80": -12.5605
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/b4c2cd13-5562-43f5-88eb-160da4aa09d1_35_6nk5.jpg",
-      "label": "real",
-      "split": "calibration",
-      "logits": {
-        "original": -14.5322,
-        "jpeg_q85": -14.4879,
-        "resize_50pct": -14.5098,
-        "social_1080_q80": -14.7828
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/42b907e4-b70d-4b02-a89a-17a6aa25f8de_8_rrlp.jpg",
-      "label": "real",
-      "split": "validation",
-      "logits": {
-        "original": -9.2236,
-        "jpeg_q85": -9.1422,
-        "resize_50pct": -9.2786,
-        "social_1080_q80": -10.2173
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/26412_7_ocpe.jpg",
-      "label": "real",
-      "split": "calibration",
-      "logits": {
-        "original": -11.7228,
-        "jpeg_q85": -11.6813,
-        "resize_50pct": -12.0997,
-        "social_1080_q80": -11.6456
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/14f9b3da-75be-4bab-9ee8-7207a73d09af_2_nxy8.jpg",
-      "label": "real",
-      "split": "validation",
-      "logits": {
-        "original": -9.6413,
-        "jpeg_q85": -9.3174,
-        "resize_50pct": -9.661,
-        "social_1080_q80": -8.3082
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/72b8abcb-c4c7-4c12-aab3-83dfd7cfe555_2_k23s.jpg",
-      "label": "real",
-      "split": "calibration",
-      "logits": {
-        "original": -12.3317,
-        "jpeg_q85": -12.1881,
-        "resize_50pct": -12.3793,
-        "social_1080_q80": -12.9313
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/0a273df5-a144-4fc5-b587-222f1023ba9e_5_2adw.jpg",
-      "label": "real",
-      "split": "validation",
-      "logits": {
-        "original": -9.2344,
-        "jpeg_q85": -8.9397,
-        "resize_50pct": -9.9229,
-        "social_1080_q80": -6.1399
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/e720ddd6-e2dc-4132-b735-eae80a2c74b5_1_to4r.jpg",
-      "label": "real",
-      "split": "calibration",
-      "logits": {
-        "original": -6.5626,
-        "jpeg_q85": -6.4539,
-        "resize_50pct": -6.4498,
-        "social_1080_q80": -7.3447
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/228b3f25-549c-4c76-b73d-c702d28d1dcb_1_jlg4.jpg",
-      "label": "real",
-      "split": "validation",
-      "logits": {
-        "original": -9.0407,
-        "jpeg_q85": -9.2862,
-        "resize_50pct": -8.9333,
-        "social_1080_q80": -10.322
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/4d28c03a-9d45-4425-9941-a8057bc1fc16_19_xdrx.jpg",
-      "label": "real",
-      "split": "calibration",
-      "logits": {
-        "original": -13.4594,
-        "jpeg_q85": -13.4615,
-        "resize_50pct": -13.4641,
-        "social_1080_q80": -13.5958
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/9b99b6f7-e68f-4c32-b2a3-2e42d753c82a_2_u73l.jpg",
-      "label": "real",
-      "split": "validation",
-      "logits": {
-        "original": -5.2631,
-        "jpeg_q85": -5.1756,
-        "resize_50pct": -4.7599,
-        "social_1080_q80": -6.99
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/6316a410-d788-4190-9616-f3f49490febb_19_dsha.jpg",
-      "label": "real",
-      "split": "calibration",
-      "logits": {
-        "original": -12.1533,
-        "jpeg_q85": -12.0524,
-        "resize_50pct": -12.3362,
-        "social_1080_q80": -8.357
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/c7356a8b-5d15-4491-aa3e-e1b38eba401d_36_2ca0.jpg",
-      "label": "real",
-      "split": "validation",
-      "logits": {
-        "original": -11.4026,
-        "jpeg_q85": -11.369,
-        "resize_50pct": -12.8027,
-        "social_1080_q80": -12.029
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/372809aa-64ee-44d4-a4c0-bdebaf577007_5_t03u.jpg",
-      "label": "real",
-      "split": "calibration",
-      "logits": {
-        "original": -10.3113,
-        "jpeg_q85": -10.3061,
-        "resize_50pct": -10.8943,
-        "social_1080_q80": -10.5636
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/4ef37064-6923-4d46-b335-3b81d59e34b9_24_1ew4.jpg",
-      "label": "real",
-      "split": "validation",
-      "logits": {
-        "original": -12.5369,
-        "jpeg_q85": -12.4728,
-        "resize_50pct": -11.5805,
-        "social_1080_q80": -12.7747
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/2622af99-7788-48e2-9951-d823327503a0_9_1ras.jpg",
-      "label": "real",
-      "split": "calibration",
-      "logits": {
-        "original": -10.0477,
-        "jpeg_q85": -9.5549,
-        "resize_50pct": -10.9127,
-        "social_1080_q80": -10.5985
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/5c02b8c4-3ce4-4a21-b9c5-c4ed78d64cc2_2_hpcy.jpg",
-      "label": "real",
-      "split": "validation",
-      "logits": {
-        "original": -8.2445,
-        "jpeg_q85": -8.2141,
-        "resize_50pct": -6.8616,
-        "social_1080_q80": -9.3324
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/cac36c1c-5b61-4ad0-9fe9-493bccadfc0f_62_a869.jpg",
-      "label": "real",
-      "split": "calibration",
-      "logits": {
-        "original": -6.5629,
-        "jpeg_q85": -6.4583,
-        "resize_50pct": -7.9076,
-        "social_1080_q80": -7.86
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/7df61cfd-c1a1-4ec2-a452-e648063cf3a4_17_nijf.jpg",
-      "label": "real",
-      "split": "validation",
-      "logits": {
-        "original": -9.3458,
-        "jpeg_q85": -9.3533,
-        "resize_50pct": -9.3531,
-        "social_1080_q80": -8.0716
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/deaf98af-dc79-4812-a009-61607e31a12c_3_5dgp.jpg",
-      "label": "real",
-      "split": "calibration",
-      "logits": {
-        "original": -11.5749,
-        "jpeg_q85": -11.5922,
-        "resize_50pct": -11.4302,
-        "social_1080_q80": -11.964
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/4859592c-7056-4faf-8faa-9ed7f4f805e0_2_uzg8.jpg",
-      "label": "real",
-      "split": "validation",
-      "logits": {
-        "original": -9.9288,
-        "jpeg_q85": -9.9441,
-        "resize_50pct": -9.5812,
-        "social_1080_q80": -8.2506
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/26234_6_949b.jpg",
-      "label": "real",
-      "split": "calibration",
-      "logits": {
-        "original": -13.8209,
-        "jpeg_q85": -13.8583,
-        "resize_50pct": -14.197,
-        "social_1080_q80": -13.9476
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/cc49353c-a884-4a15-9b8c-cb33d5adbbef_3_hhj0.jpg",
-      "label": "real",
-      "split": "validation",
-      "logits": {
-        "original": -14.8935,
-        "jpeg_q85": -14.8935,
-        "resize_50pct": -14.5572,
-        "social_1080_q80": -15.2246
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/dcc40b27-fe53-408c-8ac3-a103cded214e_66_528o.jpg",
-      "label": "real",
-      "split": "calibration",
-      "logits": {
-        "original": -8.9596,
-        "jpeg_q85": -8.8654,
-        "resize_50pct": -9.5256,
-        "social_1080_q80": -9.7354
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/8c5d9e74-d616-4eaa-8222-d8393da2b81e_2_m6au.jpg",
-      "label": "real",
-      "split": "validation",
-      "logits": {
-        "original": -14.5773,
-        "jpeg_q85": -14.5897,
-        "resize_50pct": -14.9372,
-        "social_1080_q80": -14.4169
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/198aa9f7-7ed4-420e-9ed6-233ae0a6ff03_2_od9e.jpg",
-      "label": "real",
-      "split": "calibration",
-      "logits": {
-        "original": -10.7682,
-        "jpeg_q85": -12.0423,
-        "resize_50pct": -10.8793,
-        "social_1080_q80": -12.8443
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/6dea0490-705b-4292-b7dd-acbe718b420f_10_w0by.jpg",
-      "label": "real",
-      "split": "validation",
-      "logits": {
-        "original": -10.9409,
-        "jpeg_q85": -10.9986,
-        "resize_50pct": -11.8904,
-        "social_1080_q80": -10.7879
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/8742bb5d-b868-488d-a987-71189f84f860_0_4mtx.jpg",
-      "label": "real",
-      "split": "calibration",
-      "logits": {
-        "original": -9.7377,
-        "jpeg_q85": -9.6452,
-        "resize_50pct": -10.3807,
-        "social_1080_q80": -9.8608
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/28ea5efa-5304-414a-8eee-28e71f15c3b7_4_ejwg.jpg",
-      "label": "real",
-      "split": "validation",
-      "logits": {
-        "original": -10.8557,
-        "jpeg_q85": -10.8471,
-        "resize_50pct": -10.9076,
-        "social_1080_q80": -12.0021
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/5753d3da-011b-4c5d-b7ac-fdb9b176f9e8_3_k3am.jpg",
-      "label": "real",
-      "split": "calibration",
-      "logits": {
-        "original": -10.5857,
-        "jpeg_q85": -10.5384,
-        "resize_50pct": -10.7339,
-        "social_1080_q80": -11.164
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/user/files/b031b247-327a-45a0-8d6b-269c5ec5e71b_5_8bsy.jpg",
-      "label": "real",
-      "split": "validation",
-      "logits": {
-        "original": -10.2481,
-        "jpeg_q85": -10.2443,
-        "resize_50pct": -10.4883,
-        "social_1080_q80": -11.4457
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-dialogue-astronauts-0-62a8298b-3587-4304-b5c0-09bf54cad7ef.webp",
-      "label": "ai",
-      "split": "calibration",
-      "logits": {
-        "original": -2.9269,
-        "jpeg_q85": -3.1483,
-        "resize_50pct": -3.4704,
-        "social_1080_q80": -4.2989
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-eye-to-eye-still-stage-1995-0-9554cb9c-dcd2-4444-b33c-8394732c1855.webp",
-      "label": "ai",
-      "split": "validation",
-      "logits": {
-        "original": -2.7911,
-        "jpeg_q85": -2.8027,
-        "resize_50pct": -3.0718,
-        "social_1080_q80": -4.148
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-sticker-row-death-note-v2-0-f2402638-cb02-4ec5-aea5-ca87dac02791.png",
-      "label": "ai",
-      "split": "calibration",
-      "logits": {
-        "original": -5.302,
-        "jpeg_q85": -7.209,
-        "resize_50pct": -4.2475,
-        "social_1080_q80": -7.8322
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-avatar-alien-nomaps-0-2e292e0f-c734-4345-8e7a-195f96ed1f6c.webp",
-      "label": "ai",
-      "split": "validation",
-      "logits": {
-        "original": -5.7685,
-        "jpeg_q85": -5.8215,
-        "resize_50pct": -6.1398,
-        "social_1080_q80": -6.8751
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-seed-vault-image-0-d8a61249-5ed0-43f1-a827-8894e2ac0f82.webp",
-      "label": "ai",
-      "split": "calibration",
-      "logits": {
-        "original": -2.4247,
-        "jpeg_q85": -3.4499,
-        "resize_50pct": -2.9944,
-        "social_1080_q80": -5.0948
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-haiku-clocked-out-0-9ea6f3fe-82d7-4510-ac5e-37c2833d518f.webp",
-      "label": "ai",
-      "split": "validation",
-      "logits": {
-        "original": 5.2775,
-        "jpeg_q85": 4.9576,
-        "resize_50pct": 5.0459,
-        "social_1080_q80": 2.143
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-bar-oldfashioned-0-97b897ea-8e07-44e1-866f-910e1e08c1b6.webp",
-      "label": "ai",
-      "split": "calibration",
-      "logits": {
-        "original": -5.7527,
-        "jpeg_q85": -6.0998,
-        "resize_50pct": -5.5725,
-        "social_1080_q80": -5.7059
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-basquiat-avatar-solar-deity-0-b9573306-0cb6-4a2a-bd2c-d694d3e02884.webp",
-      "label": "ai",
-      "split": "validation",
-      "logits": {
-        "original": -3.7773,
-        "jpeg_q85": -4.4469,
-        "resize_50pct": -3.9847,
-        "social_1080_q80": -4.9604
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-hiphop-kakashi-0-039eb079-886c-4ab6-99c9-74ee9d3212bd.webp",
-      "label": "ai",
-      "split": "calibration",
-      "logits": {
-        "original": -7.7783,
-        "jpeg_q85": -7.4683,
-        "resize_50pct": -7.9623,
-        "social_1080_q80": -7.2728
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-hiphop-denji-0-1997bdbd-1287-4e1e-af84-d8c5fc13c672.webp",
-      "label": "ai",
-      "split": "validation",
-      "logits": {
-        "original": -9.8576,
-        "jpeg_q85": -10.2608,
-        "resize_50pct": -10.0859,
-        "social_1080_q80": -10.5081
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-painting-king-crossed-0-43c80add-8b65-4734-a053-6864cac5647c.webp",
-      "label": "ai",
-      "split": "calibration",
-      "logits": {
-        "original": -3.0814,
-        "jpeg_q85": -3.2166,
-        "resize_50pct": -3.4172,
-        "social_1080_q80": -3.5941
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-hiphop-luffy-0-4e46e2fc-a140-4204-9a1b-c33d44f4c4b2.webp",
-      "label": "ai",
-      "split": "validation",
-      "logits": {
-        "original": -8.6624,
-        "jpeg_q85": -8.6884,
-        "resize_50pct": -9.0403,
-        "social_1080_q80": -8.9026
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-horror-deadspace-marker-cel-0-01bc11f9-1d26-46f9-8901-6cec24ec303f.webp",
-      "label": "ai",
-      "split": "calibration",
-      "logits": {
-        "original": -5.7324,
-        "jpeg_q85": -5.9947,
-        "resize_50pct": -6.16,
-        "social_1080_q80": -5.8631
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-chris-super-saiyan-dreadlocks-0-1b9c21ff-6776-4b23-911a-057c95d69aab.webp",
-      "label": "ai",
-      "split": "validation",
-      "logits": {
-        "original": -3.3469,
-        "jpeg_q85": -3.5121,
-        "resize_50pct": -3.2761,
-        "social_1080_q80": -3.2119
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-hiphop-home-afro-0-0c96a377-b3ea-4832-bff4-5b5440b747c9.webp",
-      "label": "ai",
-      "split": "calibration",
-      "logits": {
-        "original": -6.1562,
-        "jpeg_q85": -5.7438,
-        "resize_50pct": -6.3826,
-        "social_1080_q80": -5.4327
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-dialogue-knight-jester-0-e68d21b6-5b59-4102-ab07-fc6f5fd71d6b.webp",
-      "label": "ai",
-      "split": "validation",
-      "logits": {
-        "original": -1.3056,
-        "jpeg_q85": -0.7876,
-        "resize_50pct": -1.7098,
-        "social_1080_q80": -2.7708
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-haiku-im-good-0-da5d7b9f-49db-469a-a26d-a324e4d85a28.webp",
-      "label": "ai",
-      "split": "calibration",
-      "logits": {
-        "original": -2.3989,
-        "jpeg_q85": -3.0292,
-        "resize_50pct": -2.2176,
-        "social_1080_q80": -3.4577
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-paper-son-zidane-portrait-refr-0-d6a069ea-a218-42ca-bc5b-89084b6135d9.webp",
-      "label": "ai",
-      "split": "validation",
-      "logits": {
-        "original": 0.8222,
-        "jpeg_q85": -0.4393,
-        "resize_50pct": 0.6647,
-        "social_1080_q80": -0.4553
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-chris-powerline-mashup-0-993414ad-5ce4-4703-ada2-64d41e77dba1.webp",
-      "label": "ai",
-      "split": "calibration",
-      "logits": {
-        "original": -1.2506,
-        "jpeg_q85": -4.3817,
-        "resize_50pct": -1.3233,
-        "social_1080_q80": -3.9861
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-afro-lane-afro-0-635ed6ee-8656-4ca9-9013-89fde895a2e9.webp",
-      "label": "ai",
-      "split": "validation",
-      "logits": {
-        "original": -4.3329,
-        "jpeg_q85": -4.8176,
-        "resize_50pct": -4.4028,
-        "social_1080_q80": -4.6974
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/basquiat-art2-sky-shark.png",
-      "label": "ai",
-      "split": "calibration",
-      "logits": {
-        "original": 3.4117,
-        "jpeg_q85": -0.0157,
-        "resize_50pct": 3.9951,
-        "social_1080_q80": 1.4633
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-haiku-phonebooth-occupied-0-0f9b3844-b3a0-44f4-b64d-e3fe9595c33f.webp",
-      "label": "ai",
-      "split": "validation",
-      "logits": {
-        "original": -6.7772,
-        "jpeg_q85": -7.8627,
-        "resize_50pct": -7.0105,
-        "social_1080_q80": -7.994
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/basquiat-art2-urban-haiku-bodega.png",
-      "label": "ai",
-      "split": "calibration",
-      "logits": {
-        "original": 7.4921,
-        "jpeg_q85": 2.3993,
-        "resize_50pct": 8.7323,
-        "social_1080_q80": 3.9939
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-avatar-alien-nomaps-rev-0-4ddadcc2-53fe-416f-9ea1-e9ba0a3295b1.webp",
-      "label": "ai",
-      "split": "validation",
-      "logits": {
-        "original": -6.5591,
-        "jpeg_q85": -7.489,
-        "resize_50pct": -6.8007,
-        "social_1080_q80": -7.3815
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-silent-king-beggar-0-a1bc0e5a-3b86-489b-aa64-d00fc82a3333.webp",
-      "label": "ai",
-      "split": "calibration",
-      "logits": {
-        "original": -0.9021,
-        "jpeg_q85": -1.4047,
-        "resize_50pct": -1.4176,
-        "social_1080_q80": -1.981
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-alucard-bartender-toxic-0-8fd52944-0199-4fc4-9fd5-d053914517cf.webp",
-      "label": "ai",
-      "split": "validation",
-      "logits": {
-        "original": -3.4541,
-        "jpeg_q85": -4.0223,
-        "resize_50pct": -3.485,
-        "social_1080_q80": -4.5894
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-hiphop3d-inosuke-0-4a961c52-1fe3-41b3-9261-586d4d168d0d.webp",
-      "label": "ai",
-      "split": "calibration",
-      "logits": {
-        "original": -6.0495,
-        "jpeg_q85": -6.1609,
-        "resize_50pct": -6.2145,
-        "social_1080_q80": -5.6454
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-avatar-playground-nevergrowup-0-aea9b8bc-81b5-459d-81eb-b6ac1319c6b6.webp",
-      "label": "ai",
-      "split": "validation",
-      "logits": {
-        "original": -2.6218,
-        "jpeg_q85": -3.5453,
-        "resize_50pct": -3.0596,
-        "social_1080_q80": -4.3952
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-hiphop3d-levi-0-a5249309-6f3d-4c51-9d30-038aa5999f83.webp",
-      "label": "ai",
-      "split": "calibration",
-      "logits": {
-        "original": -4.2998,
-        "jpeg_q85": -4.8654,
-        "resize_50pct": -4.8381,
-        "social_1080_q80": -5.615
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-afro-lane-sio-0-2d2432da-d0ba-48e3-83d6-81826de662a4.webp",
-      "label": "ai",
-      "split": "validation",
-      "logits": {
-        "original": -3.2064,
-        "jpeg_q85": -4.8768,
-        "resize_50pct": -3.4319,
-        "social_1080_q80": -4.4849
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-gallery-mask-painting-0-7d251909-d5d8-4491-9def-0ee0a1595a59.webp",
-      "label": "ai",
-      "split": "calibration",
-      "logits": {
-        "original": -3.0399,
-        "jpeg_q85": -3.7288,
-        "resize_50pct": -2.7478,
-        "social_1080_q80": -3.9915
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/basquiat-art2-christmas-snowman-king.png",
-      "label": "ai",
-      "split": "validation",
-      "logits": {
-        "original": -0.3022,
-        "jpeg_q85": -1.7391,
-        "resize_50pct": 0.7323,
-        "social_1080_q80": -3.3623
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-gallery-tide-painting-0-1e0c5723-ee64-4610-a7b0-55d8d5a76c09.webp",
-      "label": "ai",
-      "split": "calibration",
-      "logits": {
-        "original": 1.8227,
-        "jpeg_q85": -1.8589,
-        "resize_50pct": 1.5568,
-        "social_1080_q80": -1.8695
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-basquiat-avatar-skyscraper-pho-0-cb89cbe1-ace9-49f6-9e39-3bd206e5f36f.webp",
-      "label": "ai",
-      "split": "validation",
-      "logits": {
-        "original": -7.2278,
-        "jpeg_q85": -8.2497,
-        "resize_50pct": -7.3719,
-        "social_1080_q80": -7.8454
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/basquiat-art-sky-manta.png",
-      "label": "ai",
-      "split": "calibration",
-      "logits": {
-        "original": 13.1768,
-        "jpeg_q85": 9.7179,
-        "resize_50pct": 13.4268,
-        "social_1080_q80": 9.6441
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-horror-urban-leprechaun-cel-0-f08b2006-6d4d-412f-9575-fdf1f70bb719.webp",
-      "label": "ai",
-      "split": "validation",
-      "logits": {
-        "original": -4.6532,
-        "jpeg_q85": -5.3564,
-        "resize_50pct": -4.9096,
-        "social_1080_q80": -4.9051
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/basquiat-art-urban-haiku.png",
-      "label": "ai",
-      "split": "calibration",
-      "logits": {
-        "original": 2.59,
-        "jpeg_q85": 1.2244,
-        "resize_50pct": 1.1506,
-        "social_1080_q80": -1.613
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-silent-lion-lamb-0-399c83bd-a054-44bf-8c6a-b6bfdbf13026.webp",
-      "label": "ai",
-      "split": "validation",
-      "logits": {
-        "original": -4.0992,
-        "jpeg_q85": -4.1656,
-        "resize_50pct": -4.3746,
-        "social_1080_q80": -3.8129
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-paper-son-zidane-cosplay-0-9a333305-1de4-4b95-8000-5f562f98e7ae.webp",
-      "label": "ai",
-      "split": "calibration",
-      "logits": {
-        "original": -6.8119,
-        "jpeg_q85": -7.3471,
-        "resize_50pct": -6.8524,
-        "social_1080_q80": -7.5383
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/basquiat-art2-crowned-baller.png",
-      "label": "ai",
-      "split": "validation",
-      "logits": {
-        "original": 11.182,
-        "jpeg_q85": 9.1637,
-        "resize_50pct": 11.5965,
-        "social_1080_q80": 9.1052
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-bar-margarita-0-0d397fec-3292-4b5c-9abe-4dd80baf5b69.webp",
-      "label": "ai",
-      "split": "calibration",
-      "logits": {
-        "original": -3.5899,
-        "jpeg_q85": -3.7494,
-        "resize_50pct": -4.3773,
-        "social_1080_q80": -4.0531
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-haiku-scary-scarecrow-0-9dccac45-5993-4810-963a-68436ae51fa6.webp",
-      "label": "ai",
-      "split": "validation",
-      "logits": {
-        "original": -10.265,
-        "jpeg_q85": -11.0787,
-        "resize_50pct": -10.4822,
-        "social_1080_q80": -11.5699
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-paper-son-kai-hover-carseat-ha-0-a987bcc6-470c-43a5-9b04-55b8b9010f73.webp",
-      "label": "ai",
-      "split": "calibration",
-      "logits": {
-        "original": -0.2201,
-        "jpeg_q85": 0.403,
-        "resize_50pct": -0.7123,
-        "social_1080_q80": -2.9145
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/basquiat-art-christmas-stag.png",
-      "label": "ai",
-      "split": "validation",
-      "logits": {
-        "original": 8.6902,
-        "jpeg_q85": 6.2104,
-        "resize_50pct": 9.0644,
-        "social_1080_q80": 4.8793
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-haiku-not-for-sale-0-db75a1b7-b975-4cd7-a3a1-26530dc1dc82.webp",
-      "label": "ai",
-      "split": "calibration",
-      "logits": {
-        "original": -5.9057,
-        "jpeg_q85": -5.8333,
-        "resize_50pct": -6.3427,
-        "social_1080_q80": -6.6256
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/basquiat-art2-crowned-astronaut.png",
-      "label": "ai",
-      "split": "validation",
-      "logits": {
-        "original": 5.1287,
-        "jpeg_q85": -0.0183,
-        "resize_50pct": 4.4249,
-        "social_1080_q80": 0.3531
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-sticker-row-not-a-tablet-green-0-52d97cdc-5f74-4620-bfc3-6c0a433ac06e.png",
-      "label": "ai",
-      "split": "calibration",
-      "logits": {
-        "original": 0.1459,
-        "jpeg_q85": 2.0904,
-        "resize_50pct": 0.4461,
-        "social_1080_q80": -1.7228
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-eye-to-eye-still-backstage-199-0-c01f73da-e53e-42b2-97d7-89c028e24c4f.webp",
-      "label": "ai",
-      "split": "validation",
-      "logits": {
-        "original": -4.7399,
-        "jpeg_q85": -5.4188,
-        "resize_50pct": -4.4881,
-        "social_1080_q80": -3.9803
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-chris-super-saiyan-dreadlocks-0-e015be85-1370-44ff-9c3a-e19e9caba9ec.webp",
-      "label": "ai",
-      "split": "calibration",
-      "logits": {
-        "original": -4.1717,
-        "jpeg_q85": -5.4781,
-        "resize_50pct": -4.4166,
-        "social_1080_q80": -5.3506
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-afro-lane-swordmaster-0-21c6050d-be24-43d3-a2b8-6ed043d59aa0.webp",
-      "label": "ai",
-      "split": "validation",
-      "logits": {
-        "original": -7.5458,
-        "jpeg_q85": -7.6637,
-        "resize_50pct": -8.0793,
-        "social_1080_q80": -7.387
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-hiphop-home-vash-0-cba6abf1-dc1c-4a92-9ff7-5406f906c542.webp",
-      "label": "ai",
-      "split": "calibration",
-      "logits": {
-        "original": -0.8689,
-        "jpeg_q85": -2.4892,
-        "resize_50pct": -0.6919,
-        "social_1080_q80": -2.0594
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/basquiat-art2-urban-haiku-diner.png",
-      "label": "ai",
-      "split": "validation",
-      "logits": {
-        "original": 8.6971,
-        "jpeg_q85": 5.4963,
-        "resize_50pct": 9.3984,
-        "social_1080_q80": 5.7298
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/basquiat-art-crowned-boxer.png",
-      "label": "ai",
-      "split": "calibration",
-      "logits": {
-        "original": 10.7591,
-        "jpeg_q85": 8.0461,
-        "resize_50pct": 12.0341,
-        "social_1080_q80": 7.5531
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-painting-door-neverlocked-0-ed7e7339-b044-4cdf-961b-f08455051223.webp",
-      "label": "ai",
-      "split": "validation",
-      "logits": {
-        "original": -2.4631,
-        "jpeg_q85": -2.6447,
-        "resize_50pct": -3.0393,
-        "social_1080_q80": -4.0429
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-painting-angel-grounded-0-d30a2b69-b6cf-4cf0-973a-6451705507a0.webp",
-      "label": "ai",
-      "split": "calibration",
-      "logits": {
-        "original": -3.5865,
-        "jpeg_q85": -3.6898,
-        "resize_50pct": -3.9694,
-        "social_1080_q80": -3.7634
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-hiphop-yuji-0-9066d93e-e408-4f64-95d6-efbe941df279.webp",
-      "label": "ai",
-      "split": "validation",
-      "logits": {
-        "original": -5.6621,
-        "jpeg_q85": -5.8124,
-        "resize_50pct": -6.0337,
-        "social_1080_q80": -4.9407
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-hiphop-nezuko-0-7167f32e-0b7b-46dd-954c-c908de186dc8.webp",
-      "label": "ai",
-      "split": "calibration",
-      "logits": {
-        "original": -7.4002,
-        "jpeg_q85": -8.0547,
-        "resize_50pct": -7.7795,
-        "social_1080_q80": -7.9431
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-hiphop-home-spike-0-5e09efd8-d9f0-43f2-80a9-239db95955c7.webp",
-      "label": "ai",
-      "split": "validation",
-      "logits": {
-        "original": -7.0366,
-        "jpeg_q85": -7.4127,
-        "resize_50pct": -7.2084,
-        "social_1080_q80": -7.5148
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/media-generation-avatar-wing-noceiling-0-83390762-e4b8-4227-996c-7217743fbd54.webp",
-      "label": "ai",
-      "split": "calibration",
-      "logits": {
-        "original": -7.2076,
-        "jpeg_q85": -7.0889,
-        "resize_50pct": -7.5447,
-        "social_1080_q80": -6.0389
-      }
-    },
-    {
-      "path": "/home/hatch/workspace/imagine_media/basquiat-art2-sky-owl.png",
-      "label": "ai",
-      "split": "validation",
-      "logits": {
-        "original": 1.5858,
-        "jpeg_q85": 1.7156,
-        "resize_50pct": 1.6371,
-        "social_1080_q80": 2.4287
-      }
+  "social_1080_q80": {
+   "n_real": 30,
+   "n_ai": 30,
+   "auc": 0.9811,
+   "real_logit_median": -10.89,
+   "ai_logit_median": -4.02,
+   "real_logit_max": -5.01,
+   "ai_logit_min": -7.94,
+   "band_counts": {
+    "real": {
+     "Likely real": 19,
+     "Probably real": 6,
+     "Suspected AI-generated": 1,
+     "Inconclusive": 4
+    },
+    "ai": {
+     "Likely AI-generated": 17,
+     "Inconclusive": 5,
+     "Suspected AI-generated": 8
     }
-  ],
-  "elapsed_s": 246.5
+   }
+  }
+ },
+ "validation": {
+  "original": {
+   "n_real": 30,
+   "n_ai": 30,
+   "auc": 0.9433,
+   "real_logit_median": -10.09,
+   "ai_logit_median": -3.62,
+   "real_logit_max": -5.26,
+   "ai_logit_min": -10.27,
+   "band_counts": {
+    "real": {
+     "Likely real": 13,
+     "Suspected AI-generated": 2,
+     "Probably real": 10,
+     "Inconclusive": 5
+    },
+    "ai": {
+     "Likely AI-generated": 20,
+     "Suspected AI-generated": 2,
+     "Probably real": 3,
+     "Inconclusive": 5
+    }
+   }
+  },
+  "jpeg_q85": {
+   "n_real": 30,
+   "n_ai": 30,
+   "auc": 0.92,
+   "real_logit_median": -10.09,
+   "ai_logit_median": -4.31,
+   "real_logit_max": -5.18,
+   "ai_logit_min": -11.08,
+   "band_counts": {
+    "real": {
+     "Likely real": 13,
+     "Suspected AI-generated": 2,
+     "Probably real": 10,
+     "Inconclusive": 5
+    },
+    "ai": {
+     "Likely AI-generated": 18,
+     "Suspected AI-generated": 4,
+     "Probably real": 2,
+     "Inconclusive": 5,
+     "Likely real": 1
+    }
+   }
+  },
+  "resize_50pct": {
+   "n_real": 30,
+   "n_ai": 30,
+   "auc": 0.9378,
+   "real_logit_median": -10.55,
+   "ai_logit_median": -3.73,
+   "real_logit_max": -4.76,
+   "ai_logit_min": -10.48,
+   "band_counts": {
+    "real": {
+     "Likely real": 15,
+     "Inconclusive": 5,
+     "Probably real": 9,
+     "Likely AI-generated": 1
+    },
+    "ai": {
+     "Likely AI-generated": 20,
+     "Suspected AI-generated": 2,
+     "Probably real": 3,
+     "Inconclusive": 5
+    }
+   }
+  },
+  "social_1080_q80": {
+   "n_real": 30,
+   "n_ai": 30,
+   "auc": 0.9067,
+   "real_logit_median": -10.55,
+   "ai_logit_median": -4.44,
+   "real_logit_max": -3.49,
+   "ai_logit_min": -11.57,
+   "band_counts": {
+    "real": {
+     "Likely real": 15,
+     "Inconclusive": 7,
+     "Probably real": 5,
+     "Suspected AI-generated": 2,
+     "Likely AI-generated": 1
+    },
+    "ai": {
+     "Likely AI-generated": 21,
+     "Inconclusive": 6,
+     "Likely real": 2,
+     "Probably real": 1
+    }
+   }
+  }
+ },
+ "all": {
+  "original": {
+   "n_real": 60,
+   "n_ai": 60,
+   "auc": 0.9633,
+   "real_logit_median": -10.34,
+   "ai_logit_median": -3.4,
+   "real_logit_max": -5.22,
+   "ai_logit_min": -10.27,
+   "band_counts": {
+    "real": {
+     "Likely real": 29,
+     "Suspected AI-generated": 3,
+     "Inconclusive": 9,
+     "Probably real": 19
+    },
+    "ai": {
+     "Likely AI-generated": 40,
+     "Suspected AI-generated": 8,
+     "Inconclusive": 9,
+     "Probably real": 3
+    }
+   }
+  },
+  "jpeg_q85": {
+   "n_real": 60,
+   "n_ai": 60,
+   "auc": 0.9503,
+   "real_logit_median": -10.35,
+   "ai_logit_median": -3.89,
+   "real_logit_max": -5.18,
+   "ai_logit_min": -11.08,
+   "band_counts": {
+    "real": {
+     "Likely real": 29,
+     "Suspected AI-generated": 5,
+     "Inconclusive": 7,
+     "Probably real": 19
+    },
+    "ai": {
+     "Likely AI-generated": 37,
+     "Inconclusive": 10,
+     "Suspected AI-generated": 10,
+     "Probably real": 2,
+     "Likely real": 1
+    }
+   }
+  },
+  "resize_50pct": {
+   "n_real": 60,
+   "n_ai": 60,
+   "auc": 0.9586,
+   "real_logit_median": -10.8,
+   "ai_logit_median": -3.48,
+   "real_logit_max": -4.76,
+   "ai_logit_min": -10.48,
+   "band_counts": {
+    "real": {
+     "Likely real": 33,
+     "Inconclusive": 7,
+     "Probably real": 16,
+     "Suspected AI-generated": 3,
+     "Likely AI-generated": 1
+    },
+    "ai": {
+     "Likely AI-generated": 41,
+     "Suspected AI-generated": 7,
+     "Inconclusive": 9,
+     "Probably real": 3
+    }
+   }
+  },
+  "social_1080_q80": {
+   "n_real": 60,
+   "n_ai": 60,
+   "auc": 0.9486,
+   "real_logit_median": -10.8,
+   "ai_logit_median": -4.22,
+   "real_logit_max": -3.49,
+   "ai_logit_min": -11.57,
+   "band_counts": {
+    "real": {
+     "Likely real": 34,
+     "Inconclusive": 11,
+     "Probably real": 11,
+     "Suspected AI-generated": 3,
+     "Likely AI-generated": 1
+    },
+    "ai": {
+     "Likely AI-generated": 38,
+     "Inconclusive": 11,
+     "Suspected AI-generated": 8,
+     "Likely real": 2,
+     "Probably real": 1
+    }
+   }
+  }
+ },
+ "rows": [
+  {
+   "path": "27a2889d-6500-4c3b-95f4-5e3de017b95e_9_09od.jpg",
+   "label": "real",
+   "split": "calibration",
+   "logits": {
+    "original": -12.331,
+    "jpeg_q85": -12.2601,
+    "resize_50pct": -13.632,
+    "social_1080_q80": -13.1782
+   }
+  },
+  {
+   "path": "b9c8adfb-0429-4bff-b4ef-f0b01d71526d_19_gx31.jpg",
+   "label": "real",
+   "split": "validation",
+   "logits": {
+    "original": -12.3516,
+    "jpeg_q85": -12.3616,
+    "resize_50pct": -12.7521,
+    "social_1080_q80": -12.4674
+   }
+  },
+  {
+   "path": "18254e06-2e69-4e0a-8d37-50619d1da60b_14_m0y3.jpg",
+   "label": "real",
+   "split": "calibration",
+   "logits": {
+    "original": -11.1231,
+    "jpeg_q85": -11.0633,
+    "resize_50pct": -11.2388,
+    "social_1080_q80": -11.9359
+   }
+  },
+  {
+   "path": "35f00142-3de2-4e15-b9e5-8d0e479d2679_3_4tip.jpg",
+   "label": "real",
+   "split": "validation",
+   "logits": {
+    "original": -6.1991,
+    "jpeg_q85": -6.1482,
+    "resize_50pct": -6.9335,
+    "social_1080_q80": -6.772
+   }
+  },
+  {
+   "path": "1acd5584-2bc7-4ff1-bf26-e81c275e389b_41_l8mo.jpg",
+   "label": "real",
+   "split": "calibration",
+   "logits": {
+    "original": -7.7226,
+    "jpeg_q85": -7.7262,
+    "resize_50pct": -7.5087,
+    "social_1080_q80": -8.9332
+   }
+  },
+  {
+   "path": "23925_6_mi3a.jpg",
+   "label": "real",
+   "split": "validation",
+   "logits": {
+    "original": -10.3769,
+    "jpeg_q85": -10.4035,
+    "resize_50pct": -11.9639,
+    "social_1080_q80": -9.1337
+   }
+  },
+  {
+   "path": "9101c215-2784-45c8-a62c-aedf7b445c93_26_nxr8.jpg",
+   "label": "real",
+   "split": "calibration",
+   "logits": {
+    "original": -9.3483,
+    "jpeg_q85": -9.1653,
+    "resize_50pct": -9.3325,
+    "social_1080_q80": -10.3565
+   }
+  },
+  {
+   "path": "27039_3_6fq1.jpg",
+   "label": "real",
+   "split": "validation",
+   "logits": {
+    "original": -13.8377,
+    "jpeg_q85": -13.8172,
+    "resize_50pct": -14.1699,
+    "social_1080_q80": -13.5499
+   }
+  },
+  {
+   "path": "241697ed-7723-4abd-a3a7-f2f7129045cc_10_vx4u.jpg",
+   "label": "real",
+   "split": "calibration",
+   "logits": {
+    "original": -10.2994,
+    "jpeg_q85": -10.1797,
+    "resize_50pct": -10.419,
+    "social_1080_q80": -11.0382
+   }
+  },
+  {
+   "path": "9f04ef30-ab40-4284-b81c-6b24f88e8a5f_13_1tlk.jpg",
+   "label": "real",
+   "split": "validation",
+   "logits": {
+    "original": -7.4768,
+    "jpeg_q85": -7.462,
+    "resize_50pct": -7.4732,
+    "social_1080_q80": -6.3688
+   }
+  },
+  {
+   "path": "89469f91-215f-4295-b524-a4a01181fe5f_30_rysu.jpg",
+   "label": "real",
+   "split": "calibration",
+   "logits": {
+    "original": -11.5042,
+    "jpeg_q85": -11.4332,
+    "resize_50pct": -11.3124,
+    "social_1080_q80": -12.765
+   }
+  },
+  {
+   "path": "ce8298a6-f303-4b5b-a523-b433dfd5a1fd_16_be0i.jpg",
+   "label": "real",
+   "split": "validation",
+   "logits": {
+    "original": -8.043,
+    "jpeg_q85": -8.0332,
+    "resize_50pct": -8.9712,
+    "social_1080_q80": -7.9341
+   }
+  },
+  {
+   "path": "26239_2_372g.jpg",
+   "label": "real",
+   "split": "calibration",
+   "logits": {
+    "original": -10.8014,
+    "jpeg_q85": -10.8398,
+    "resize_50pct": -11.64,
+    "social_1080_q80": -10.5146
+   }
+  },
+  {
+   "path": "5577b157-9e48-49f5-8105-66f4f76c8690_23_i5fd.jpg",
+   "label": "real",
+   "split": "validation",
+   "logits": {
+    "original": -9.8671,
+    "jpeg_q85": -9.8594,
+    "resize_50pct": -10.8038,
+    "social_1080_q80": -10.2699
+   }
+  },
+  {
+   "path": "a52909c5-efc4-44fa-a71e-d46c67b9188f_22_7wzn.jpg",
+   "label": "real",
+   "split": "calibration",
+   "logits": {
+    "original": -12.4357,
+    "jpeg_q85": -12.3653,
+    "resize_50pct": -12.5256,
+    "social_1080_q80": -12.1328
+   }
+  },
+  {
+   "path": "1f3bf1d4-5df0-4631-8d15-b3ebdc5474dc_2_js6d.jpg",
+   "label": "real",
+   "split": "validation",
+   "logits": {
+    "original": -7.2153,
+    "jpeg_q85": -7.267,
+    "resize_50pct": -7.2205,
+    "social_1080_q80": -3.4948
+   }
+  },
+  {
+   "path": "49b42864-e896-4eb7-b2a7-c0c09854e874_7_pdyl.jpg",
+   "label": "real",
+   "split": "calibration",
+   "logits": {
+    "original": -9.4399,
+    "jpeg_q85": -8.8885,
+    "resize_50pct": -9.7662,
+    "social_1080_q80": -9.545
+   }
+  },
+  {
+   "path": "f17f2168-c98c-4ee5-9027-0b8ca5c945ad_3_fy88.jpg",
+   "label": "real",
+   "split": "validation",
+   "logits": {
+    "original": -7.6272,
+    "jpeg_q85": -7.5586,
+    "resize_50pct": -7.5068,
+    "social_1080_q80": -8.2311
+   }
+  },
+  {
+   "path": "5e774612-a920-4056-a404-2bb911fbee86_21_vzsg.jpg",
+   "label": "real",
+   "split": "calibration",
+   "logits": {
+    "original": -5.2249,
+    "jpeg_q85": -5.2096,
+    "resize_50pct": -5.8052,
+    "social_1080_q80": -5.0124
+   }
+  },
+  {
+   "path": "67e5e7f1-922b-4c7f-931d-1e1fd39a0fa3_24_awf4.jpg",
+   "label": "real",
+   "split": "validation",
+   "logits": {
+    "original": -9.3807,
+    "jpeg_q85": -9.5004,
+    "resize_50pct": -9.585,
+    "social_1080_q80": -10.814
+   }
+  },
+  {
+   "path": "4b417cae-b296-4c72-b4bb-c3d2adc445cd_18_xm5i.jpg",
+   "label": "real",
+   "split": "calibration",
+   "logits": {
+    "original": -9.6121,
+    "jpeg_q85": -9.3808,
+    "resize_50pct": -9.6231,
+    "social_1080_q80": -10.4921
+   }
+  },
+  {
+   "path": "26238_3_xhyo.jpg",
+   "label": "real",
+   "split": "validation",
+   "logits": {
+    "original": -10.9353,
+    "jpeg_q85": -11.0247,
+    "resize_50pct": -10.7985,
+    "social_1080_q80": -11.819
+   }
+  },
+  {
+   "path": "df156d4c-4e49-4ed5-84c4-b4ec218ba68c_4_09xn.jpg",
+   "label": "real",
+   "split": "calibration",
+   "logits": {
+    "original": -7.5774,
+    "jpeg_q85": -7.4761,
+    "resize_50pct": -6.269,
+    "social_1080_q80": -8.162
+   }
+  },
+  {
+   "path": "359cc1d3-5da7-419f-9d6d-7763d35864d8_4_wawo.jpg",
+   "label": "real",
+   "split": "validation",
+   "logits": {
+    "original": -12.7908,
+    "jpeg_q85": -12.8571,
+    "resize_50pct": -13.0273,
+    "social_1080_q80": -13.2311
+   }
+  },
+  {
+   "path": "0250fcc2-8650-49f7-9a7b-e799e71e876c_21_okob.jpg",
+   "label": "real",
+   "split": "calibration",
+   "logits": {
+    "original": -9.787,
+    "jpeg_q85": -9.8151,
+    "resize_50pct": -9.6728,
+    "social_1080_q80": -10.93
+   }
+  },
+  {
+   "path": "4f94e28a-a84d-4368-853c-3b0ba58d2b82_5_sslw.jpg",
+   "label": "real",
+   "split": "validation",
+   "logits": {
+    "original": -11.1632,
+    "jpeg_q85": -10.9101,
+    "resize_50pct": -10.6097,
+    "social_1080_q80": -11.6038
+   }
+  },
+  {
+   "path": "99daa20a-c09c-49ed-a02d-4bd424203856_34_vhsp.jpg",
+   "label": "real",
+   "split": "calibration",
+   "logits": {
+    "original": -12.0023,
+    "jpeg_q85": -11.9173,
+    "resize_50pct": -11.9849,
+    "social_1080_q80": -10.8527
+   }
+  },
+  {
+   "path": "676a0f27-5da0-4f0c-82d3-a8a365a60c7f_0_w77d.jpg",
+   "label": "real",
+   "split": "validation",
+   "logits": {
+    "original": -12.3352,
+    "jpeg_q85": -12.242,
+    "resize_50pct": -12.0185,
+    "social_1080_q80": -13.0682
+   }
+  },
+  {
+   "path": "56c9faa9-b875-47ad-b35c-572504fef48f_2_k90e.jpg",
+   "label": "real",
+   "split": "calibration",
+   "logits": {
+    "original": -13.5936,
+    "jpeg_q85": -13.3452,
+    "resize_50pct": -13.3602,
+    "social_1080_q80": -13.1396
+   }
+  },
+  {
+   "path": "5eac586f-d50d-4528-9e0a-2c657556364d_29_c80s.jpg",
+   "label": "real",
+   "split": "validation",
+   "logits": {
+    "original": -12.4274,
+    "jpeg_q85": -12.2935,
+    "resize_50pct": -12.8076,
+    "social_1080_q80": -12.5605
+   }
+  },
+  {
+   "path": "b4c2cd13-5562-43f5-88eb-160da4aa09d1_35_6nk5.jpg",
+   "label": "real",
+   "split": "calibration",
+   "logits": {
+    "original": -14.5322,
+    "jpeg_q85": -14.4879,
+    "resize_50pct": -14.5098,
+    "social_1080_q80": -14.7828
+   }
+  },
+  {
+   "path": "42b907e4-b70d-4b02-a89a-17a6aa25f8de_8_rrlp.jpg",
+   "label": "real",
+   "split": "validation",
+   "logits": {
+    "original": -9.2236,
+    "jpeg_q85": -9.1422,
+    "resize_50pct": -9.2786,
+    "social_1080_q80": -10.2173
+   }
+  },
+  {
+   "path": "26412_7_ocpe.jpg",
+   "label": "real",
+   "split": "calibration",
+   "logits": {
+    "original": -11.7228,
+    "jpeg_q85": -11.6813,
+    "resize_50pct": -12.0997,
+    "social_1080_q80": -11.6456
+   }
+  },
+  {
+   "path": "14f9b3da-75be-4bab-9ee8-7207a73d09af_2_nxy8.jpg",
+   "label": "real",
+   "split": "validation",
+   "logits": {
+    "original": -9.6413,
+    "jpeg_q85": -9.3174,
+    "resize_50pct": -9.661,
+    "social_1080_q80": -8.3082
+   }
+  },
+  {
+   "path": "72b8abcb-c4c7-4c12-aab3-83dfd7cfe555_2_k23s.jpg",
+   "label": "real",
+   "split": "calibration",
+   "logits": {
+    "original": -12.3317,
+    "jpeg_q85": -12.1881,
+    "resize_50pct": -12.3793,
+    "social_1080_q80": -12.9313
+   }
+  },
+  {
+   "path": "0a273df5-a144-4fc5-b587-222f1023ba9e_5_2adw.jpg",
+   "label": "real",
+   "split": "validation",
+   "logits": {
+    "original": -9.2344,
+    "jpeg_q85": -8.9397,
+    "resize_50pct": -9.9229,
+    "social_1080_q80": -6.1399
+   }
+  },
+  {
+   "path": "e720ddd6-e2dc-4132-b735-eae80a2c74b5_1_to4r.jpg",
+   "label": "real",
+   "split": "calibration",
+   "logits": {
+    "original": -6.5626,
+    "jpeg_q85": -6.4539,
+    "resize_50pct": -6.4498,
+    "social_1080_q80": -7.3447
+   }
+  },
+  {
+   "path": "228b3f25-549c-4c76-b73d-c702d28d1dcb_1_jlg4.jpg",
+   "label": "real",
+   "split": "validation",
+   "logits": {
+    "original": -9.0407,
+    "jpeg_q85": -9.2862,
+    "resize_50pct": -8.9333,
+    "social_1080_q80": -10.322
+   }
+  },
+  {
+   "path": "4d28c03a-9d45-4425-9941-a8057bc1fc16_19_xdrx.jpg",
+   "label": "real",
+   "split": "calibration",
+   "logits": {
+    "original": -13.4594,
+    "jpeg_q85": -13.4615,
+    "resize_50pct": -13.4641,
+    "social_1080_q80": -13.5958
+   }
+  },
+  {
+   "path": "9b99b6f7-e68f-4c32-b2a3-2e42d753c82a_2_u73l.jpg",
+   "label": "real",
+   "split": "validation",
+   "logits": {
+    "original": -5.2631,
+    "jpeg_q85": -5.1756,
+    "resize_50pct": -4.7599,
+    "social_1080_q80": -6.99
+   }
+  },
+  {
+   "path": "6316a410-d788-4190-9616-f3f49490febb_19_dsha.jpg",
+   "label": "real",
+   "split": "calibration",
+   "logits": {
+    "original": -12.1533,
+    "jpeg_q85": -12.0524,
+    "resize_50pct": -12.3362,
+    "social_1080_q80": -8.357
+   }
+  },
+  {
+   "path": "c7356a8b-5d15-4491-aa3e-e1b38eba401d_36_2ca0.jpg",
+   "label": "real",
+   "split": "validation",
+   "logits": {
+    "original": -11.4026,
+    "jpeg_q85": -11.369,
+    "resize_50pct": -12.8027,
+    "social_1080_q80": -12.029
+   }
+  },
+  {
+   "path": "372809aa-64ee-44d4-a4c0-bdebaf577007_5_t03u.jpg",
+   "label": "real",
+   "split": "calibration",
+   "logits": {
+    "original": -10.3113,
+    "jpeg_q85": -10.3061,
+    "resize_50pct": -10.8943,
+    "social_1080_q80": -10.5636
+   }
+  },
+  {
+   "path": "4ef37064-6923-4d46-b335-3b81d59e34b9_24_1ew4.jpg",
+   "label": "real",
+   "split": "validation",
+   "logits": {
+    "original": -12.5369,
+    "jpeg_q85": -12.4728,
+    "resize_50pct": -11.5805,
+    "social_1080_q80": -12.7747
+   }
+  },
+  {
+   "path": "2622af99-7788-48e2-9951-d823327503a0_9_1ras.jpg",
+   "label": "real",
+   "split": "calibration",
+   "logits": {
+    "original": -10.0477,
+    "jpeg_q85": -9.5549,
+    "resize_50pct": -10.9127,
+    "social_1080_q80": -10.5985
+   }
+  },
+  {
+   "path": "5c02b8c4-3ce4-4a21-b9c5-c4ed78d64cc2_2_hpcy.jpg",
+   "label": "real",
+   "split": "validation",
+   "logits": {
+    "original": -8.2445,
+    "jpeg_q85": -8.2141,
+    "resize_50pct": -6.8616,
+    "social_1080_q80": -9.3324
+   }
+  },
+  {
+   "path": "cac36c1c-5b61-4ad0-9fe9-493bccadfc0f_62_a869.jpg",
+   "label": "real",
+   "split": "calibration",
+   "logits": {
+    "original": -6.5629,
+    "jpeg_q85": -6.4583,
+    "resize_50pct": -7.9076,
+    "social_1080_q80": -7.86
+   }
+  },
+  {
+   "path": "7df61cfd-c1a1-4ec2-a452-e648063cf3a4_17_nijf.jpg",
+   "label": "real",
+   "split": "validation",
+   "logits": {
+    "original": -9.3458,
+    "jpeg_q85": -9.3533,
+    "resize_50pct": -9.3531,
+    "social_1080_q80": -8.0716
+   }
+  },
+  {
+   "path": "deaf98af-dc79-4812-a009-61607e31a12c_3_5dgp.jpg",
+   "label": "real",
+   "split": "calibration",
+   "logits": {
+    "original": -11.5749,
+    "jpeg_q85": -11.5922,
+    "resize_50pct": -11.4302,
+    "social_1080_q80": -11.964
+   }
+  },
+  {
+   "path": "4859592c-7056-4faf-8faa-9ed7f4f805e0_2_uzg8.jpg",
+   "label": "real",
+   "split": "validation",
+   "logits": {
+    "original": -9.9288,
+    "jpeg_q85": -9.9441,
+    "resize_50pct": -9.5812,
+    "social_1080_q80": -8.2506
+   }
+  },
+  {
+   "path": "26234_6_949b.jpg",
+   "label": "real",
+   "split": "calibration",
+   "logits": {
+    "original": -13.8209,
+    "jpeg_q85": -13.8583,
+    "resize_50pct": -14.197,
+    "social_1080_q80": -13.9476
+   }
+  },
+  {
+   "path": "cc49353c-a884-4a15-9b8c-cb33d5adbbef_3_hhj0.jpg",
+   "label": "real",
+   "split": "validation",
+   "logits": {
+    "original": -14.8935,
+    "jpeg_q85": -14.8935,
+    "resize_50pct": -14.5572,
+    "social_1080_q80": -15.2246
+   }
+  },
+  {
+   "path": "dcc40b27-fe53-408c-8ac3-a103cded214e_66_528o.jpg",
+   "label": "real",
+   "split": "calibration",
+   "logits": {
+    "original": -8.9596,
+    "jpeg_q85": -8.8654,
+    "resize_50pct": -9.5256,
+    "social_1080_q80": -9.7354
+   }
+  },
+  {
+   "path": "8c5d9e74-d616-4eaa-8222-d8393da2b81e_2_m6au.jpg",
+   "label": "real",
+   "split": "validation",
+   "logits": {
+    "original": -14.5773,
+    "jpeg_q85": -14.5897,
+    "resize_50pct": -14.9372,
+    "social_1080_q80": -14.4169
+   }
+  },
+  {
+   "path": "198aa9f7-7ed4-420e-9ed6-233ae0a6ff03_2_od9e.jpg",
+   "label": "real",
+   "split": "calibration",
+   "logits": {
+    "original": -10.7682,
+    "jpeg_q85": -12.0423,
+    "resize_50pct": -10.8793,
+    "social_1080_q80": -12.8443
+   }
+  },
+  {
+   "path": "6dea0490-705b-4292-b7dd-acbe718b420f_10_w0by.jpg",
+   "label": "real",
+   "split": "validation",
+   "logits": {
+    "original": -10.9409,
+    "jpeg_q85": -10.9986,
+    "resize_50pct": -11.8904,
+    "social_1080_q80": -10.7879
+   }
+  },
+  {
+   "path": "8742bb5d-b868-488d-a987-71189f84f860_0_4mtx.jpg",
+   "label": "real",
+   "split": "calibration",
+   "logits": {
+    "original": -9.7377,
+    "jpeg_q85": -9.6452,
+    "resize_50pct": -10.3807,
+    "social_1080_q80": -9.8608
+   }
+  },
+  {
+   "path": "28ea5efa-5304-414a-8eee-28e71f15c3b7_4_ejwg.jpg",
+   "label": "real",
+   "split": "validation",
+   "logits": {
+    "original": -10.8557,
+    "jpeg_q85": -10.8471,
+    "resize_50pct": -10.9076,
+    "social_1080_q80": -12.0021
+   }
+  },
+  {
+   "path": "5753d3da-011b-4c5d-b7ac-fdb9b176f9e8_3_k3am.jpg",
+   "label": "real",
+   "split": "calibration",
+   "logits": {
+    "original": -10.5857,
+    "jpeg_q85": -10.5384,
+    "resize_50pct": -10.7339,
+    "social_1080_q80": -11.164
+   }
+  },
+  {
+   "path": "b031b247-327a-45a0-8d6b-269c5ec5e71b_5_8bsy.jpg",
+   "label": "real",
+   "split": "validation",
+   "logits": {
+    "original": -10.2481,
+    "jpeg_q85": -10.2443,
+    "resize_50pct": -10.4883,
+    "social_1080_q80": -11.4457
+   }
+  },
+  {
+   "path": "media-generation-dialogue-astronauts-0-62a8298b-3587-4304-b5c0-09bf54cad7ef.webp",
+   "label": "ai",
+   "split": "calibration",
+   "logits": {
+    "original": -2.9269,
+    "jpeg_q85": -3.1483,
+    "resize_50pct": -3.4704,
+    "social_1080_q80": -4.2989
+   }
+  },
+  {
+   "path": "media-generation-eye-to-eye-still-stage-1995-0-9554cb9c-dcd2-4444-b33c-8394732c1855.webp",
+   "label": "ai",
+   "split": "validation",
+   "logits": {
+    "original": -2.7911,
+    "jpeg_q85": -2.8027,
+    "resize_50pct": -3.0718,
+    "social_1080_q80": -4.148
+   }
+  },
+  {
+   "path": "media-generation-sticker-row-death-note-v2-0-f2402638-cb02-4ec5-aea5-ca87dac02791.png",
+   "label": "ai",
+   "split": "calibration",
+   "logits": {
+    "original": -5.302,
+    "jpeg_q85": -7.209,
+    "resize_50pct": -4.2475,
+    "social_1080_q80": -7.8322
+   }
+  },
+  {
+   "path": "media-generation-avatar-alien-nomaps-0-2e292e0f-c734-4345-8e7a-195f96ed1f6c.webp",
+   "label": "ai",
+   "split": "validation",
+   "logits": {
+    "original": -5.7685,
+    "jpeg_q85": -5.8215,
+    "resize_50pct": -6.1398,
+    "social_1080_q80": -6.8751
+   }
+  },
+  {
+   "path": "media-generation-seed-vault-image-0-d8a61249-5ed0-43f1-a827-8894e2ac0f82.webp",
+   "label": "ai",
+   "split": "calibration",
+   "logits": {
+    "original": -2.4247,
+    "jpeg_q85": -3.4499,
+    "resize_50pct": -2.9944,
+    "social_1080_q80": -5.0948
+   }
+  },
+  {
+   "path": "media-generation-haiku-clocked-out-0-9ea6f3fe-82d7-4510-ac5e-37c2833d518f.webp",
+   "label": "ai",
+   "split": "validation",
+   "logits": {
+    "original": 5.2775,
+    "jpeg_q85": 4.9576,
+    "resize_50pct": 5.0459,
+    "social_1080_q80": 2.143
+   }
+  },
+  {
+   "path": "media-generation-bar-oldfashioned-0-97b897ea-8e07-44e1-866f-910e1e08c1b6.webp",
+   "label": "ai",
+   "split": "calibration",
+   "logits": {
+    "original": -5.7527,
+    "jpeg_q85": -6.0998,
+    "resize_50pct": -5.5725,
+    "social_1080_q80": -5.7059
+   }
+  },
+  {
+   "path": "media-generation-basquiat-avatar-solar-deity-0-b9573306-0cb6-4a2a-bd2c-d694d3e02884.webp",
+   "label": "ai",
+   "split": "validation",
+   "logits": {
+    "original": -3.7773,
+    "jpeg_q85": -4.4469,
+    "resize_50pct": -3.9847,
+    "social_1080_q80": -4.9604
+   }
+  },
+  {
+   "path": "media-generation-hiphop-kakashi-0-039eb079-886c-4ab6-99c9-74ee9d3212bd.webp",
+   "label": "ai",
+   "split": "calibration",
+   "logits": {
+    "original": -7.7783,
+    "jpeg_q85": -7.4683,
+    "resize_50pct": -7.9623,
+    "social_1080_q80": -7.2728
+   }
+  },
+  {
+   "path": "media-generation-hiphop-denji-0-1997bdbd-1287-4e1e-af84-d8c5fc13c672.webp",
+   "label": "ai",
+   "split": "validation",
+   "logits": {
+    "original": -9.8576,
+    "jpeg_q85": -10.2608,
+    "resize_50pct": -10.0859,
+    "social_1080_q80": -10.5081
+   }
+  },
+  {
+   "path": "media-generation-painting-king-crossed-0-43c80add-8b65-4734-a053-6864cac5647c.webp",
+   "label": "ai",
+   "split": "calibration",
+   "logits": {
+    "original": -3.0814,
+    "jpeg_q85": -3.2166,
+    "resize_50pct": -3.4172,
+    "social_1080_q80": -3.5941
+   }
+  },
+  {
+   "path": "media-generation-hiphop-luffy-0-4e46e2fc-a140-4204-9a1b-c33d44f4c4b2.webp",
+   "label": "ai",
+   "split": "validation",
+   "logits": {
+    "original": -8.6624,
+    "jpeg_q85": -8.6884,
+    "resize_50pct": -9.0403,
+    "social_1080_q80": -8.9026
+   }
+  },
+  {
+   "path": "media-generation-horror-deadspace-marker-cel-0-01bc11f9-1d26-46f9-8901-6cec24ec303f.webp",
+   "label": "ai",
+   "split": "calibration",
+   "logits": {
+    "original": -5.7324,
+    "jpeg_q85": -5.9947,
+    "resize_50pct": -6.16,
+    "social_1080_q80": -5.8631
+   }
+  },
+  {
+   "path": "media-generation-chris-super-saiyan-dreadlocks-0-1b9c21ff-6776-4b23-911a-057c95d69aab.webp",
+   "label": "ai",
+   "split": "validation",
+   "logits": {
+    "original": -3.3469,
+    "jpeg_q85": -3.5121,
+    "resize_50pct": -3.2761,
+    "social_1080_q80": -3.2119
+   }
+  },
+  {
+   "path": "media-generation-hiphop-home-afro-0-0c96a377-b3ea-4832-bff4-5b5440b747c9.webp",
+   "label": "ai",
+   "split": "calibration",
+   "logits": {
+    "original": -6.1562,
+    "jpeg_q85": -5.7438,
+    "resize_50pct": -6.3826,
+    "social_1080_q80": -5.4327
+   }
+  },
+  {
+   "path": "media-generation-dialogue-knight-jester-0-e68d21b6-5b59-4102-ab07-fc6f5fd71d6b.webp",
+   "label": "ai",
+   "split": "validation",
+   "logits": {
+    "original": -1.3056,
+    "jpeg_q85": -0.7876,
+    "resize_50pct": -1.7098,
+    "social_1080_q80": -2.7708
+   }
+  },
+  {
+   "path": "media-generation-haiku-im-good-0-da5d7b9f-49db-469a-a26d-a324e4d85a28.webp",
+   "label": "ai",
+   "split": "calibration",
+   "logits": {
+    "original": -2.3989,
+    "jpeg_q85": -3.0292,
+    "resize_50pct": -2.2176,
+    "social_1080_q80": -3.4577
+   }
+  },
+  {
+   "path": "media-generation-paper-son-zidane-portrait-refr-0-d6a069ea-a218-42ca-bc5b-89084b6135d9.webp",
+   "label": "ai",
+   "split": "validation",
+   "logits": {
+    "original": 0.8222,
+    "jpeg_q85": -0.4393,
+    "resize_50pct": 0.6647,
+    "social_1080_q80": -0.4553
+   }
+  },
+  {
+   "path": "media-generation-chris-powerline-mashup-0-993414ad-5ce4-4703-ada2-64d41e77dba1.webp",
+   "label": "ai",
+   "split": "calibration",
+   "logits": {
+    "original": -1.2506,
+    "jpeg_q85": -4.3817,
+    "resize_50pct": -1.3233,
+    "social_1080_q80": -3.9861
+   }
+  },
+  {
+   "path": "media-generation-afro-lane-afro-0-635ed6ee-8656-4ca9-9013-89fde895a2e9.webp",
+   "label": "ai",
+   "split": "validation",
+   "logits": {
+    "original": -4.3329,
+    "jpeg_q85": -4.8176,
+    "resize_50pct": -4.4028,
+    "social_1080_q80": -4.6974
+   }
+  },
+  {
+   "path": "basquiat-art2-sky-shark.png",
+   "label": "ai",
+   "split": "calibration",
+   "logits": {
+    "original": 3.4117,
+    "jpeg_q85": -0.0157,
+    "resize_50pct": 3.9951,
+    "social_1080_q80": 1.4633
+   }
+  },
+  {
+   "path": "media-generation-haiku-phonebooth-occupied-0-0f9b3844-b3a0-44f4-b64d-e3fe9595c33f.webp",
+   "label": "ai",
+   "split": "validation",
+   "logits": {
+    "original": -6.7772,
+    "jpeg_q85": -7.8627,
+    "resize_50pct": -7.0105,
+    "social_1080_q80": -7.994
+   }
+  },
+  {
+   "path": "basquiat-art2-urban-haiku-bodega.png",
+   "label": "ai",
+   "split": "calibration",
+   "logits": {
+    "original": 7.4921,
+    "jpeg_q85": 2.3993,
+    "resize_50pct": 8.7323,
+    "social_1080_q80": 3.9939
+   }
+  },
+  {
+   "path": "media-generation-avatar-alien-nomaps-rev-0-4ddadcc2-53fe-416f-9ea1-e9ba0a3295b1.webp",
+   "label": "ai",
+   "split": "validation",
+   "logits": {
+    "original": -6.5591,
+    "jpeg_q85": -7.489,
+    "resize_50pct": -6.8007,
+    "social_1080_q80": -7.3815
+   }
+  },
+  {
+   "path": "media-generation-silent-king-beggar-0-a1bc0e5a-3b86-489b-aa64-d00fc82a3333.webp",
+   "label": "ai",
+   "split": "calibration",
+   "logits": {
+    "original": -0.9021,
+    "jpeg_q85": -1.4047,
+    "resize_50pct": -1.4176,
+    "social_1080_q80": -1.981
+   }
+  },
+  {
+   "path": "media-generation-alucard-bartender-toxic-0-8fd52944-0199-4fc4-9fd5-d053914517cf.webp",
+   "label": "ai",
+   "split": "validation",
+   "logits": {
+    "original": -3.4541,
+    "jpeg_q85": -4.0223,
+    "resize_50pct": -3.485,
+    "social_1080_q80": -4.5894
+   }
+  },
+  {
+   "path": "media-generation-hiphop3d-inosuke-0-4a961c52-1fe3-41b3-9261-586d4d168d0d.webp",
+   "label": "ai",
+   "split": "calibration",
+   "logits": {
+    "original": -6.0495,
+    "jpeg_q85": -6.1609,
+    "resize_50pct": -6.2145,
+    "social_1080_q80": -5.6454
+   }
+  },
+  {
+   "path": "media-generation-avatar-playground-nevergrowup-0-aea9b8bc-81b5-459d-81eb-b6ac1319c6b6.webp",
+   "label": "ai",
+   "split": "validation",
+   "logits": {
+    "original": -2.6218,
+    "jpeg_q85": -3.5453,
+    "resize_50pct": -3.0596,
+    "social_1080_q80": -4.3952
+   }
+  },
+  {
+   "path": "media-generation-hiphop3d-levi-0-a5249309-6f3d-4c51-9d30-038aa5999f83.webp",
+   "label": "ai",
+   "split": "calibration",
+   "logits": {
+    "original": -4.2998,
+    "jpeg_q85": -4.8654,
+    "resize_50pct": -4.8381,
+    "social_1080_q80": -5.615
+   }
+  },
+  {
+   "path": "media-generation-afro-lane-sio-0-2d2432da-d0ba-48e3-83d6-81826de662a4.webp",
+   "label": "ai",
+   "split": "validation",
+   "logits": {
+    "original": -3.2064,
+    "jpeg_q85": -4.8768,
+    "resize_50pct": -3.4319,
+    "social_1080_q80": -4.4849
+   }
+  },
+  {
+   "path": "media-generation-gallery-mask-painting-0-7d251909-d5d8-4491-9def-0ee0a1595a59.webp",
+   "label": "ai",
+   "split": "calibration",
+   "logits": {
+    "original": -3.0399,
+    "jpeg_q85": -3.7288,
+    "resize_50pct": -2.7478,
+    "social_1080_q80": -3.9915
+   }
+  },
+  {
+   "path": "basquiat-art2-christmas-snowman-king.png",
+   "label": "ai",
+   "split": "validation",
+   "logits": {
+    "original": -0.3022,
+    "jpeg_q85": -1.7391,
+    "resize_50pct": 0.7323,
+    "social_1080_q80": -3.3623
+   }
+  },
+  {
+   "path": "media-generation-gallery-tide-painting-0-1e0c5723-ee64-4610-a7b0-55d8d5a76c09.webp",
+   "label": "ai",
+   "split": "calibration",
+   "logits": {
+    "original": 1.8227,
+    "jpeg_q85": -1.8589,
+    "resize_50pct": 1.5568,
+    "social_1080_q80": -1.8695
+   }
+  },
+  {
+   "path": "media-generation-basquiat-avatar-skyscraper-pho-0-cb89cbe1-ace9-49f6-9e39-3bd206e5f36f.webp",
+   "label": "ai",
+   "split": "validation",
+   "logits": {
+    "original": -7.2278,
+    "jpeg_q85": -8.2497,
+    "resize_50pct": -7.3719,
+    "social_1080_q80": -7.8454
+   }
+  },
+  {
+   "path": "basquiat-art-sky-manta.png",
+   "label": "ai",
+   "split": "calibration",
+   "logits": {
+    "original": 13.1768,
+    "jpeg_q85": 9.7179,
+    "resize_50pct": 13.4268,
+    "social_1080_q80": 9.6441
+   }
+  },
+  {
+   "path": "media-generation-horror-urban-leprechaun-cel-0-f08b2006-6d4d-412f-9575-fdf1f70bb719.webp",
+   "label": "ai",
+   "split": "validation",
+   "logits": {
+    "original": -4.6532,
+    "jpeg_q85": -5.3564,
+    "resize_50pct": -4.9096,
+    "social_1080_q80": -4.9051
+   }
+  },
+  {
+   "path": "basquiat-art-urban-haiku.png",
+   "label": "ai",
+   "split": "calibration",
+   "logits": {
+    "original": 2.59,
+    "jpeg_q85": 1.2244,
+    "resize_50pct": 1.1506,
+    "social_1080_q80": -1.613
+   }
+  },
+  {
+   "path": "media-generation-silent-lion-lamb-0-399c83bd-a054-44bf-8c6a-b6bfdbf13026.webp",
+   "label": "ai",
+   "split": "validation",
+   "logits": {
+    "original": -4.0992,
+    "jpeg_q85": -4.1656,
+    "resize_50pct": -4.3746,
+    "social_1080_q80": -3.8129
+   }
+  },
+  {
+   "path": "media-generation-paper-son-zidane-cosplay-0-9a333305-1de4-4b95-8000-5f562f98e7ae.webp",
+   "label": "ai",
+   "split": "calibration",
+   "logits": {
+    "original": -6.8119,
+    "jpeg_q85": -7.3471,
+    "resize_50pct": -6.8524,
+    "social_1080_q80": -7.5383
+   }
+  },
+  {
+   "path": "basquiat-art2-crowned-baller.png",
+   "label": "ai",
+   "split": "validation",
+   "logits": {
+    "original": 11.182,
+    "jpeg_q85": 9.1637,
+    "resize_50pct": 11.5965,
+    "social_1080_q80": 9.1052
+   }
+  },
+  {
+   "path": "media-generation-bar-margarita-0-0d397fec-3292-4b5c-9abe-4dd80baf5b69.webp",
+   "label": "ai",
+   "split": "calibration",
+   "logits": {
+    "original": -3.5899,
+    "jpeg_q85": -3.7494,
+    "resize_50pct": -4.3773,
+    "social_1080_q80": -4.0531
+   }
+  },
+  {
+   "path": "media-generation-haiku-scary-scarecrow-0-9dccac45-5993-4810-963a-68436ae51fa6.webp",
+   "label": "ai",
+   "split": "validation",
+   "logits": {
+    "original": -10.265,
+    "jpeg_q85": -11.0787,
+    "resize_50pct": -10.4822,
+    "social_1080_q80": -11.5699
+   }
+  },
+  {
+   "path": "media-generation-paper-son-kai-hover-carseat-ha-0-a987bcc6-470c-43a5-9b04-55b8b9010f73.webp",
+   "label": "ai",
+   "split": "calibration",
+   "logits": {
+    "original": -0.2201,
+    "jpeg_q85": 0.403,
+    "resize_50pct": -0.7123,
+    "social_1080_q80": -2.9145
+   }
+  },
+  {
+   "path": "basquiat-art-christmas-stag.png",
+   "label": "ai",
+   "split": "validation",
+   "logits": {
+    "original": 8.6902,
+    "jpeg_q85": 6.2104,
+    "resize_50pct": 9.0644,
+    "social_1080_q80": 4.8793
+   }
+  },
+  {
+   "path": "media-generation-haiku-not-for-sale-0-db75a1b7-b975-4cd7-a3a1-26530dc1dc82.webp",
+   "label": "ai",
+   "split": "calibration",
+   "logits": {
+    "original": -5.9057,
+    "jpeg_q85": -5.8333,
+    "resize_50pct": -6.3427,
+    "social_1080_q80": -6.6256
+   }
+  },
+  {
+   "path": "basquiat-art2-crowned-astronaut.png",
+   "label": "ai",
+   "split": "validation",
+   "logits": {
+    "original": 5.1287,
+    "jpeg_q85": -0.0183,
+    "resize_50pct": 4.4249,
+    "social_1080_q80": 0.3531
+   }
+  },
+  {
+   "path": "media-generation-sticker-row-not-a-tablet-green-0-52d97cdc-5f74-4620-bfc3-6c0a433ac06e.png",
+   "label": "ai",
+   "split": "calibration",
+   "logits": {
+    "original": 0.1459,
+    "jpeg_q85": 2.0904,
+    "resize_50pct": 0.4461,
+    "social_1080_q80": -1.7228
+   }
+  },
+  {
+   "path": "media-generation-eye-to-eye-still-backstage-199-0-c01f73da-e53e-42b2-97d7-89c028e24c4f.webp",
+   "label": "ai",
+   "split": "validation",
+   "logits": {
+    "original": -4.7399,
+    "jpeg_q85": -5.4188,
+    "resize_50pct": -4.4881,
+    "social_1080_q80": -3.9803
+   }
+  },
+  {
+   "path": "media-generation-chris-super-saiyan-dreadlocks-0-e015be85-1370-44ff-9c3a-e19e9caba9ec.webp",
+   "label": "ai",
+   "split": "calibration",
+   "logits": {
+    "original": -4.1717,
+    "jpeg_q85": -5.4781,
+    "resize_50pct": -4.4166,
+    "social_1080_q80": -5.3506
+   }
+  },
+  {
+   "path": "media-generation-afro-lane-swordmaster-0-21c6050d-be24-43d3-a2b8-6ed043d59aa0.webp",
+   "label": "ai",
+   "split": "validation",
+   "logits": {
+    "original": -7.5458,
+    "jpeg_q85": -7.6637,
+    "resize_50pct": -8.0793,
+    "social_1080_q80": -7.387
+   }
+  },
+  {
+   "path": "media-generation-hiphop-home-vash-0-cba6abf1-dc1c-4a92-9ff7-5406f906c542.webp",
+   "label": "ai",
+   "split": "calibration",
+   "logits": {
+    "original": -0.8689,
+    "jpeg_q85": -2.4892,
+    "resize_50pct": -0.6919,
+    "social_1080_q80": -2.0594
+   }
+  },
+  {
+   "path": "basquiat-art2-urban-haiku-diner.png",
+   "label": "ai",
+   "split": "validation",
+   "logits": {
+    "original": 8.6971,
+    "jpeg_q85": 5.4963,
+    "resize_50pct": 9.3984,
+    "social_1080_q80": 5.7298
+   }
+  },
+  {
+   "path": "basquiat-art-crowned-boxer.png",
+   "label": "ai",
+   "split": "calibration",
+   "logits": {
+    "original": 10.7591,
+    "jpeg_q85": 8.0461,
+    "resize_50pct": 12.0341,
+    "social_1080_q80": 7.5531
+   }
+  },
+  {
+   "path": "media-generation-painting-door-neverlocked-0-ed7e7339-b044-4cdf-961b-f08455051223.webp",
+   "label": "ai",
+   "split": "validation",
+   "logits": {
+    "original": -2.4631,
+    "jpeg_q85": -2.6447,
+    "resize_50pct": -3.0393,
+    "social_1080_q80": -4.0429
+   }
+  },
+  {
+   "path": "media-generation-painting-angel-grounded-0-d30a2b69-b6cf-4cf0-973a-6451705507a0.webp",
+   "label": "ai",
+   "split": "calibration",
+   "logits": {
+    "original": -3.5865,
+    "jpeg_q85": -3.6898,
+    "resize_50pct": -3.9694,
+    "social_1080_q80": -3.7634
+   }
+  },
+  {
+   "path": "media-generation-hiphop-yuji-0-9066d93e-e408-4f64-95d6-efbe941df279.webp",
+   "label": "ai",
+   "split": "validation",
+   "logits": {
+    "original": -5.6621,
+    "jpeg_q85": -5.8124,
+    "resize_50pct": -6.0337,
+    "social_1080_q80": -4.9407
+   }
+  },
+  {
+   "path": "media-generation-hiphop-nezuko-0-7167f32e-0b7b-46dd-954c-c908de186dc8.webp",
+   "label": "ai",
+   "split": "calibration",
+   "logits": {
+    "original": -7.4002,
+    "jpeg_q85": -8.0547,
+    "resize_50pct": -7.7795,
+    "social_1080_q80": -7.9431
+   }
+  },
+  {
+   "path": "media-generation-hiphop-home-spike-0-5e09efd8-d9f0-43f2-80a9-239db95955c7.webp",
+   "label": "ai",
+   "split": "validation",
+   "logits": {
+    "original": -7.0366,
+    "jpeg_q85": -7.4127,
+    "resize_50pct": -7.2084,
+    "social_1080_q80": -7.5148
+   }
+  },
+  {
+   "path": "media-generation-avatar-wing-noceiling-0-83390762-e4b8-4227-996c-7217743fbd54.webp",
+   "label": "ai",
+   "split": "calibration",
+   "logits": {
+    "original": -7.2076,
+    "jpeg_q85": -7.0889,
+    "resize_50pct": -7.5447,
+    "social_1080_q80": -6.0389
+   }
+  },
+  {
+   "path": "basquiat-art2-sky-owl.png",
+   "label": "ai",
+   "split": "validation",
+   "logits": {
+    "original": 1.5858,
+    "jpeg_q85": 1.7156,
+    "resize_50pct": 1.6371,
+    "social_1080_q80": 2.4287
+   }
+  }
+ ],
+ "elapsed_s": 246.5
 }

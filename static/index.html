@@ -24,12 +24,13 @@ button{background:var(--acc);color:#111;border:0;border-radius:8px;padding:9px 1
 .small{color:var(--mut);font-size:13px} a{color:var(--acc)}
 </style></head><body><div class="wrap">
 <h1>VERITAS <span>AI</span></h1>
+<p class="sub" style="margin-top:-14px">🦉 an <b>Athena</b> forensic instrument</p>
 <p class="sub">Media forensics · Images · audio · video · validated C2PA · two detectors. Signals are shown separately — no single fused score, and <b>inconclusive is a real answer</b>. A detector score is evidence, never proof.</p>
 <div id="drop"><b>Drop media</b> or tap to choose — one file, or a batch<br><span class="small">JPG / PNG / WebP · WAV / MP3 / FLAC · MP4 / MOV / WebM · analyzed in memory, bytes never stored</span>
 <input type="file" id="file" accept="image/*,audio/*,video/*" multiple hidden></div>
 <div id="out"></div>
 <div class="card"><h3>History</h3><div id="hist" class="small">—</div></div>
-<p class="small">Model: Community Forensics ViT-S/16 384 (MIT), FP32 ONNX on CPU + INT8 stability check · crop &amp; laundering spread · EXIF/PNG/XMP/C2PA provenance · SHA-256 + dHash. Bands calibrated Phase 0; second detector + validated C2PA Phase 4; installable PWA + batch Phase 5.</p>
+<p class="small">Model: Community Forensics ViT-S/16 384 (MIT), FP32 ONNX on CPU + INT8 stability check · crop &amp; laundering spread · EXIF/PNG/XMP/C2PA provenance · SHA-256 + dHash. Built by Athena · Bands calibrated Phase 0; second detector + validated C2PA Phase 4; installable PWA + batch Phase 5.</p>
 </div>
 <script>
 const $=s=>document.querySelector(s), drop=$('#drop'), file=$('#file');

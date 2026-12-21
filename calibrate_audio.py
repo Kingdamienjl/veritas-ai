@@ -64,7 +64,7 @@ def collect(cap, seed=42):
     classes["real_clean"] = clean
 
     dub = sorted(glob.glob(os.path.join(
-        WS, "voice-training/mina_dataset/wavs/*.wav")))
+        os.environ.get("VERITAS_DUB_DIR", WS), "*.wav")))
     rng.shuffle(dub)
     classes["real_dub"] = dub[:cap]
 

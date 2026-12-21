@@ -1,5 +1,8 @@
 # Veritas AI — Media Forensics (images · audio · video)
 
+> 🦉 **An Athena forensic instrument** — built by Athena for Chris, December 2026. Evidence, not proof.
+
+
 Local-first AI-media forensic tool. Signals are reported **separately** —
 there is no single fused "98% AI" score, and **Inconclusive** is a real
 verdict. A detector score is evidence, never proof.
@@ -167,10 +170,9 @@ total depending on load.
 
 ## Deployed (2026-12-20)
 
-Live on AltAthena: **https://altathena.tail4e8997.ts.net:8766/**
+Deployed on the home cluster: **a tailnet-only HTTPS address**
 (tailnet only, Tailscale Serve HTTPS → 127.0.0.1:8766, so the PWA
-installs on phone/tablet). systemd unit `veritas-ai.service`,
-code at `/opt/veritas-ai`, venv Python 3.13, ffmpeg installed.
+installs on phone/tablet). systemd unit, venv Python 3.13, ffmpeg.
 Verified: health OK, logo analysis 2.36s with validated C2PA.
 No API key set (tailnet-only exposure); set `VERITAS_API_KEY` in
 the unit if exposure ever widens. Redeploy: tar the folder
@@ -188,7 +190,7 @@ python3 -m venv --system-site-packages .venv
 ```
 
 Binds localhost by default. For tablet/phone access, run it on a cluster
-box (AltAthena LXC) behind Tailscale — do **not** anchor it on Fails PC's
+box (the home server LXC) behind Tailscale — do **not** anchor it on the gaming PC's
 4070 (gaming/media card, guarded); CPU is fast enough for Phase 1.
 
 ## Roadmap

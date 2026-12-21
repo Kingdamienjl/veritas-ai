@@ -62,7 +62,7 @@
  "rows": [
   {
    "label": "real_clean",
-   "path": "/home/hatch/workspace/veritas-ai/data/audio_fixtures/ami_en2001b_1993_2020.wav",
+   "path": "ami_en2001b_1993_2020.wav",
    "split": "calibration",
    "sha256": "ed3119d1f1e44b77",
    "variants": {
@@ -85,7 +85,7 @@
   },
   {
    "label": "real_clean",
-   "path": "/home/hatch/workspace/veritas-ai/data/audio_fixtures/fleurs_en_test_18066939864018796519.wav",
+   "path": "fleurs_en_test_18066939864018796519.wav",
    "split": "validation",
    "sha256": "301144a89f2b3dd2",
    "variants": {
@@ -108,7 +108,7 @@
   },
   {
    "label": "real_clean",
-   "path": "/home/hatch/workspace/veritas-ai/data/audio_fixtures/fleurs_en_test_3529855487992513201.wav",
+   "path": "fleurs_en_test_3529855487992513201.wav",
    "split": "calibration",
    "sha256": "b15246f0a22a7de7",
    "variants": {
@@ -131,7 +131,7 @@
   },
   {
    "label": "real_clean",
-   "path": "/home/hatch/workspace/veritas-ai/data/audio_fixtures/fleurs_en_test_8173060820032255320.wav",
+   "path": "fleurs_en_test_8173060820032255320.wav",
    "split": "validation",
    "sha256": "1d528a219e6da143",
    "variants": {
@@ -154,7 +154,7 @@
   },
   {
    "label": "real_clean",
-   "path": "/home/hatch/workspace/veritas-ai/data/audio_fixtures/librispeech_test_clean_1089_134686_0000.wav",
+   "path": "librispeech_test_clean_1089_134686_0000.wav",
    "split": "calibration",
    "sha256": "0b1785dba56f22af",
    "variants": {
@@ -177,7 +177,7 @@
   },
   {
    "label": "real_clean",
-   "path": "/home/hatch/workspace/veritas-ai/data/audio_fixtures/librispeech_test_clean_1221_135767_0010.wav",
+   "path": "librispeech_test_clean_1221_135767_0010.wav",
    "split": "validation",
    "sha256": "08c932d132f7a129",
    "variants": {
@@ -200,7 +200,7 @@
   },
   {
    "label": "real_clean",
-   "path": "/home/hatch/workspace/veritas-ai/data/audio_fixtures/librispeech_test_clean_1284_1180_0010.wav",
+   "path": "librispeech_test_clean_1284_1180_0010.wav",
    "split": "calibration",
    "sha256": "ebf4334cbb248708",
    "variants": {
@@ -223,7 +223,7 @@
   },
   {
    "label": "real_clean",
-   "path": "/home/hatch/workspace/veritas-ai/data/audio_fixtures/librispeech_test_clean_260_123440_0004.wav",
+   "path": "librispeech_test_clean_260_123440_0004.wav",
    "split": "validation",
    "sha256": "b705182467706b10",
    "variants": {
@@ -246,7 +246,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E04_011.wav",
+   "path": "mina_E04_011.wav",
    "split": "calibration",
    "sha256": "88fce5373a11f96c",
    "variants": {
@@ -269,7 +269,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E11_004.wav",
+   "path": "mina_E11_004.wav",
    "split": "validation",
    "sha256": "da93c286e5bc06aa",
    "variants": {
@@ -292,7 +292,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E05_016.wav",
+   "path": "mina_E05_016.wav",
    "split": "calibration",
    "sha256": "46ec8097ff1fd9b2",
    "variants": {
@@ -315,7 +315,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E06_023.wav",
+   "path": "mina_E06_023.wav",
    "split": "validation",
    "sha256": "8b431636d7cc0aa4",
    "variants": {
@@ -338,7 +338,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E07_012.wav",
+   "path": "mina_E07_012.wav",
    "split": "calibration",
    "sha256": "497411998be2d559",
    "variants": {
@@ -361,7 +361,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E09_036.wav",
+   "path": "mina_E09_036.wav",
    "split": "validation",
    "sha256": "9b851af5624d1681",
    "variants": {
@@ -384,7 +384,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E05_018.wav",
+   "path": "mina_E05_018.wav",
    "split": "calibration",
    "sha256": "fb8430864f0418c4",
    "variants": {
@@ -407,7 +407,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E06_045.wav",
+   "path": "mina_E06_045.wav",
    "split": "validation",
    "sha256": "b8ae44f21631a0e0",
    "variants": {
@@ -430,7 +430,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E03_033.wav",
+   "path": "mina_E03_033.wav",
    "split": "calibration",
    "sha256": "52b921d9781aa7c0",
    "variants": {
@@ -453,7 +453,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E09_027.wav",
+   "path": "mina_E09_027.wav",
    "split": "validation",
    "sha256": "45f3fe73c42b9c8a",
    "variants": {
@@ -476,7 +476,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E06_052.wav",
+   "path": "mina_E06_052.wav",
    "split": "calibration",
    "sha256": "03c20800d586f00e",
    "variants": {
@@ -499,7 +499,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E08_010.wav",
+   "path": "mina_E08_010.wav",
    "split": "validation",
    "sha256": "10005c6b5889cb2e",
    "variants": {
@@ -522,7 +522,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E10_019.wav",
+   "path": "mina_E10_019.wav",
    "split": "calibration",
    "sha256": "11eda2b1c6a35aea",
    "variants": {
@@ -545,7 +545,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E10_003.wav",
+   "path": "mina_E10_003.wav",
    "split": "validation",
    "sha256": "cd34bb9c0c7fb55f",
    "variants": {
@@ -568,7 +568,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E02_032.wav",
+   "path": "mina_E02_032.wav",
    "split": "calibration",
    "sha256": "345f89852ff51cdc",
    "variants": {
@@ -591,7 +591,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E04_001.wav",
+   "path": "mina_E04_001.wav",
    "split": "validation",
    "sha256": "9eba8ac4beb06b46",
    "variants": {
@@ -614,7 +614,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E01_013.wav",
+   "path": "mina_E01_013.wav",
    "split": "calibration",
    "sha256": "5f5147e3f3d08de1",
    "variants": {
@@ -637,7 +637,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E09_045.wav",
+   "path": "mina_E09_045.wav",
    "split": "validation",
    "sha256": "d0d480b7ac435b1f",
    "variants": {
@@ -660,7 +660,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E10_032.wav",
+   "path": "mina_E10_032.wav",
    "split": "calibration",
    "sha256": "ccb57451f0ddc7ef",
    "variants": {
@@ -683,7 +683,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E06_017.wav",
+   "path": "mina_E06_017.wav",
    "split": "validation",
    "sha256": "2d65c5e90ea58cc7",
    "variants": {
@@ -706,7 +706,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E03_007.wav",
+   "path": "mina_E03_007.wav",
    "split": "calibration",
    "sha256": "f4e3a1894cd97900",
    "variants": {
@@ -729,7 +729,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E10_047.wav",
+   "path": "mina_E10_047.wav",
    "split": "validation",
    "sha256": "ef9f29f3a66c2b5e",
    "variants": {
@@ -752,7 +752,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E01_024.wav",
+   "path": "mina_E01_024.wav",
    "split": "calibration",
    "sha256": "e3562bd6167ad21e",
    "variants": {
@@ -775,7 +775,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E11_008.wav",
+   "path": "mina_E11_008.wav",
    "split": "validation",
    "sha256": "5f660cbc2d826250",
    "variants": {
@@ -798,7 +798,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E05_027.wav",
+   "path": "mina_E05_027.wav",
    "split": "calibration",
    "sha256": "2b2354a31c589781",
    "variants": {
@@ -821,7 +821,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E07_031.wav",
+   "path": "mina_E07_031.wav",
    "split": "validation",
    "sha256": "f1b46abf134c5f70",
    "variants": {
@@ -844,7 +844,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E03_051.wav",
+   "path": "mina_E03_051.wav",
    "split": "calibration",
    "sha256": "d2c66a885bf371e5",
    "variants": {
@@ -867,7 +867,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E06_025.wav",
+   "path": "mina_E06_025.wav",
    "split": "validation",
    "sha256": "f184a7c169198b89",
    "variants": {
@@ -890,7 +890,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E06_073.wav",
+   "path": "mina_E06_073.wav",
    "split": "calibration",
    "sha256": "31ddfe2fadb5f47e",
    "variants": {
@@ -913,7 +913,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E01_015.wav",
+   "path": "mina_E01_015.wav",
    "split": "validation",
    "sha256": "1d715ae26c995fdb",
    "variants": {
@@ -936,7 +936,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E10_043.wav",
+   "path": "mina_E10_043.wav",
    "split": "calibration",
    "sha256": "906fbf0e4deb8169",
    "variants": {
@@ -959,7 +959,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E06_063.wav",
+   "path": "mina_E06_063.wav",
    "split": "validation",
    "sha256": "30256598d55180cf",
    "variants": {
@@ -982,7 +982,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E04_037.wav",
+   "path": "mina_E04_037.wav",
    "split": "calibration",
    "sha256": "14855a3aa6253fef",
    "variants": {
@@ -1005,7 +1005,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E03_055.wav",
+   "path": "mina_E03_055.wav",
    "split": "validation",
    "sha256": "d1a608ec4dd050e6",
    "variants": {
@@ -1028,7 +1028,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E10_000.wav",
+   "path": "mina_E10_000.wav",
    "split": "calibration",
    "sha256": "20dc63fa62d686a3",
    "variants": {
@@ -1051,7 +1051,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E09_029.wav",
+   "path": "mina_E09_029.wav",
    "split": "validation",
    "sha256": "9161e19b3103be11",
    "variants": {
@@ -1074,7 +1074,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E09_017.wav",
+   "path": "mina_E09_017.wav",
    "split": "calibration",
    "sha256": "771b7346b714a4b1",
    "variants": {
@@ -1097,7 +1097,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E06_058.wav",
+   "path": "mina_E06_058.wav",
    "split": "validation",
    "sha256": "4ba64e139a437eef",
    "variants": {
@@ -1120,7 +1120,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E07_033.wav",
+   "path": "mina_E07_033.wav",
    "split": "calibration",
    "sha256": "e8dcd22f752c2b57",
    "variants": {
@@ -1143,7 +1143,7 @@
   },
   {
    "label": "real_dub",
-   "path": "/home/hatch/workspace/voice-training/mina_dataset/wavs/mina_E10_028.wav",
+   "path": "mina_E10_028.wav",
    "split": "validation",
    "sha256": "2e94f41e05b86463",
    "variants": {
@@ -1166,7 +1166,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/xtts_athena_test.wav",
+   "path": "xtts_athena_test.wav",
    "split": "calibration",
    "sha256": "d17152f1960d99cb",
    "variants": {
@@ -1189,7 +1189,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/voice-training/live_best250_tender_20261025.wav",
+   "path": "live_best250_tender_20261025.wav",
    "split": "validation",
    "sha256": "a3dc4ebb72b303ff",
    "variants": {
@@ -1212,7 +1212,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/voice-training/wholetext_samplemode_energetic_20261026.wav",
+   "path": "wholetext_samplemode_energetic_20261026.wav",
    "split": "calibration",
    "sha256": "f90a37c289536d79",
    "variants": {
@@ -1235,7 +1235,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/voice-training/xtts-ab-base-greeting.wav",
+   "path": "xtts-ab-base-greeting.wav",
    "split": "validation",
    "sha256": "402c690094c6982b",
    "variants": {
@@ -1258,7 +1258,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/voice-training/xtts-live-metal-medium.wav",
+   "path": "xtts-live-metal-medium.wav",
    "split": "calibration",
    "sha256": "380e6ebae7e65264",
    "variants": {
@@ -1281,7 +1281,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/voice-training/live_best250_wholetext_energetic_20261026.wav",
+   "path": "live_best250_wholetext_energetic_20261026.wav",
    "split": "validation",
    "sha256": "efbf8d68780279f0",
    "variants": {
@@ -1304,7 +1304,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/voice-training/live_best250_fixed_short_20261026.wav",
+   "path": "live_best250_fixed_short_20261026.wav",
    "split": "calibration",
    "sha256": "0d2bbabedc72fa65",
    "variants": {
@@ -1327,7 +1327,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/voice-training/xtts-ab-best250-medium.wav",
+   "path": "xtts-ab-best250-medium.wav",
    "split": "validation",
    "sha256": "1c1907f149dd770e",
    "variants": {
@@ -1350,7 +1350,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/voice-training/live_best250_fixed_tender_20261026.wav",
+   "path": "live_best250_fixed_tender_20261026.wav",
    "split": "calibration",
    "sha256": "254e59000e911447",
    "variants": {
@@ -1373,7 +1373,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/voice-training/xtts-ab-base-pauses.wav",
+   "path": "xtts-ab-base-pauses.wav",
    "split": "validation",
    "sha256": "170e0bb61672d480",
    "variants": {
@@ -1396,7 +1396,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/voice-training/xtts-ab-189-greeting.wav",
+   "path": "xtts-ab-189-greeting.wav",
    "split": "calibration",
    "sha256": "d4db445aff5f6a34",
    "variants": {
@@ -1419,7 +1419,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/voice-training/wholetext_samplemode_tender_20261026.wav",
+   "path": "wholetext_samplemode_tender_20261026.wav",
    "split": "validation",
    "sha256": "b93ed1c49b537dea",
    "variants": {
@@ -1442,7 +1442,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/voice-training/live_best250_wholetext_tender_20261026.wav",
+   "path": "live_best250_wholetext_tender_20261026.wav",
    "split": "calibration",
    "sha256": "94171af3bdefecfa",
    "variants": {
@@ -1465,7 +1465,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/voice-training/v7_live_test.wav",
+   "path": "v7_live_test.wav",
    "split": "validation",
    "sha256": "94aedf00f25306fe",
    "variants": {
@@ -1488,7 +1488,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/xtts_athena_test3.wav",
+   "path": "xtts_athena_test3.wav",
    "split": "calibration",
    "sha256": "31d2beb0cdf1de9d",
    "variants": {
@@ -1511,7 +1511,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/voice-training/xtts-live-base-echo-medium.wav",
+   "path": "xtts-live-base-echo-medium.wav",
    "split": "validation",
    "sha256": "3c9152b8a2a4e3aa",
    "variants": {
@@ -1534,7 +1534,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/voice-training/xtts-live-metal-greeting.wav",
+   "path": "xtts-live-metal-greeting.wav",
    "split": "calibration",
    "sha256": "a6810d39be939d03",
    "variants": {
@@ -1557,7 +1557,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/voice-training/v7_live_test3.wav",
+   "path": "v7_live_test3.wav",
    "split": "validation",
    "sha256": "6021bbfc6eb5e435",
    "variants": {
@@ -1580,7 +1580,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/voice-training/xtts-live-base-echo-greeting.wav",
+   "path": "xtts-live-base-echo-greeting.wav",
    "split": "calibration",
    "sha256": "230f271978ccf89c",
    "variants": {
@@ -1603,7 +1603,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/voice-training/xtts-ab-base-medium.wav",
+   "path": "xtts-ab-base-medium.wav",
    "split": "validation",
    "sha256": "96c8bc8d18eadd92",
    "variants": {
@@ -1626,7 +1626,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/voice-training/v7_live_test2.wav",
+   "path": "v7_live_test2.wav",
    "split": "calibration",
    "sha256": "57dc3eff9c5c0c38",
    "variants": {
@@ -1649,7 +1649,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/xtts_athena_gpu_test.wav",
+   "path": "xtts_athena_gpu_test.wav",
    "split": "validation",
    "sha256": "3edf8f397dab7025",
    "variants": {
@@ -1672,7 +1672,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/voice-training/xtts-live-base-metal-medium.wav",
+   "path": "xtts-live-base-metal-medium.wav",
    "split": "calibration",
    "sha256": "ee20e05bd9c53538",
    "variants": {
@@ -1695,7 +1695,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/xtts_athena_test4.wav",
+   "path": "xtts_athena_test4.wav",
    "split": "validation",
    "sha256": "2bbbcac273a33f90",
    "variants": {
@@ -1718,7 +1718,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/voice-training/xtts-live-base-medium.wav",
+   "path": "xtts-live-base-medium.wav",
    "split": "calibration",
    "sha256": "6560b9ef08d7b1e1",
    "variants": {
@@ -1741,7 +1741,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/voice-training/xtts-ab-best250-greeting.wav",
+   "path": "xtts-ab-best250-greeting.wav",
    "split": "validation",
    "sha256": "1b3ada4d93410e25",
    "variants": {
@@ -1764,7 +1764,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/voice-training/xtts-ab-189-pauses.wav",
+   "path": "xtts-ab-189-pauses.wav",
    "split": "calibration",
    "sha256": "65f75651a857921b",
    "variants": {
@@ -1787,7 +1787,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/voice-training/xtts-live-base-metal2-greeting.wav",
+   "path": "xtts-live-base-metal2-greeting.wav",
    "split": "validation",
    "sha256": "f4d64b67156d7812",
    "variants": {
@@ -1810,7 +1810,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/voice-training/xtts-live-base-metal2-medium.wav",
+   "path": "xtts-live-base-metal2-medium.wav",
    "split": "calibration",
    "sha256": "60bca48979131733",
    "variants": {
@@ -1833,7 +1833,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/voice-training/xtts-ab-189-medium.wav",
+   "path": "xtts-ab-189-medium.wav",
    "split": "validation",
    "sha256": "95111643f58fd11d",
    "variants": {
@@ -1856,7 +1856,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/xtts_athena_test5.wav",
+   "path": "xtts_athena_test5.wav",
    "split": "calibration",
    "sha256": "08bbc72f8f75f580",
    "variants": {
@@ -1879,7 +1879,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/voice-training/xtts-ab-best250-pauses.wav",
+   "path": "xtts-ab-best250-pauses.wav",
    "split": "validation",
    "sha256": "88b671fd49895e1a",
    "variants": {
@@ -1902,7 +1902,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/voice-training/xtts-live-base-greeting.wav",
+   "path": "xtts-live-base-greeting.wav",
    "split": "calibration",
    "sha256": "aa934d9fe216602b",
    "variants": {
@@ -1925,7 +1925,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/voice-training/live_189_rollback_20261026.wav",
+   "path": "live_189_rollback_20261026.wav",
    "split": "validation",
    "sha256": "902d729555206b75",
    "variants": {
@@ -1948,7 +1948,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/voice-training/xtts-test-74s-ref.wav",
+   "path": "xtts-test-74s-ref.wav",
    "split": "calibration",
    "sha256": "1b3ada4d93410e25",
    "variants": {
@@ -1971,7 +1971,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/voice-training/xtts-live-base-metal-greeting.wav",
+   "path": "xtts-live-base-metal-greeting.wav",
    "split": "validation",
    "sha256": "b8553360490ebfb2",
    "variants": {
@@ -1994,7 +1994,7 @@
   },
   {
    "label": "ai_xtts",
-   "path": "/home/hatch/workspace/xtts_athena_test6.wav",
+   "path": "xtts_athena_test6.wav",
    "split": "calibration",
    "sha256": "0f03362bf0371494",
    "variants": {
